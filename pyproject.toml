@@ -1,0 +1,15 @@
+[project]
+name = "llm-serving"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "guidellm==0.8.1",
+    "matplotlib>=3.10,<4",
+    "modal==1.6.3",
+]
+
+[dependency-groups]
+dev = [
+    "pylint>=4,<5",
+    "pytest>=8,<10",
+]
