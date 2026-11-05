@@ -4,7 +4,7 @@
 
 Measure how much Qwen inference one GPU can serve while keeping latency acceptable, and what that capacity costs. The primary result is the highest measured output-token rate that satisfies the fixed latency limits, paired with estimated dollars per million output tokens. Publish full load curves, raw captures, configuration, and actual billing records so the conclusion can be challenged.
 
-P0 is a local simulator harness and is implemented. P1–P4 are plans, not completed GPU results. See [STATE.md](../STATE.md) for the current status and the [README](../README.md) for local commands.
+P0 is a local simulator harness and is implemented. P1–P5 have phase specs; see [STATE.md](../STATE.md) for current progress and the [README](../README.md) for local commands. Planned GPU results are not claims of measured performance.
 
 ## Questions
 
@@ -12,6 +12,7 @@ P0 is a local simulator harness and is implemented. P1–P4 are plans, not compl
 2. Does a prefix-aware router preserve enough cache locality to beat simpler policies without adding meaningful latency?
 3. Does an A10 deliver a lower cost per SLO-qualified output token than an L4 for the same workload?
 4. Which observations are reproducible, and which depend on a particular model, GPU, workload, or billing window?
+5. After the initial study, which measured bottleneck is worth improving, and does the change help at the same latency target?
 
 ## Architecture
 
@@ -35,6 +36,7 @@ flowchart LR
   end
   R --> P["P4 analysis and publication"]
   O --> P
+  P --> Q["P5 targeted optimization — planned"]
 ```
 
 The P0 simulator checks the measurement path; its latency and throughput are not predictions for vLLM. The planned GPU path needs its own calibration. The router is a P2 experiment, not part of every P1 or P3 baseline.
@@ -60,6 +62,7 @@ Each GPU sweep point should be an idempotent Modal call with a timeout. Persist 
 | [P2](p2.md) | Compare routing policies | Two-backend simulator curves and bounded GPU validation |
 | [P3](p3.md) | Compare GPU economics | Matched L4/A10 curves at the same SLO and workload |
 | [P4](p4.md) | Publish the study | Reproduction steps, raw results, plots, cost log, limits, postmortem |
+| [P5](p5.md) | Diagnose and improve one measured bottleneck | A controlled before/after comparison with raw evidence, regression checks, and cost impact |
 
 Do not begin a later phase merely because its document exists. Update [STATE.md](../STATE.md) when the measured evidence changes.
 
