@@ -3,9 +3,13 @@ name = "llm-serving"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi==0.162.0",
     "guidellm==0.8.1",
+    "httpx==0.28.1",
     "matplotlib>=3.10,<4",
     "modal==1.6.3",
+    "transformers==5.8.1",
+    "uvicorn==0.54.0",
 ]
 
 [dependency-groups]
