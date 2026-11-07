@@ -1,5 +1,7 @@
 """Remote weight staging and one bounded, private Modal L4 serving smoke."""
 
+# pylint: disable=too-many-lines
+
 from __future__ import annotations
 
 import importlib
@@ -89,8 +91,15 @@ RAW_FILES = (
     "gpu.jsonl",
     "server.log",
 )
+P3_RAW_FILES = (*RAW_FILES, "hardware.json", "rates.json")
+P3_GPU_NAME = "A10"
+P3_GPU_MODEL = "NVIDIA A10"
+P3_GPU_MODELS = (P3_GPU_MODEL, "NVIDIA A10G")
+P3_CPU_CORES = 4
+P3_MEMORY_GIB = 16
 
 app = modal.App("llm-serving-p1-l4-smoke")
+p3_app = modal.App("llm-serving-p3-a10")
 model_volume = modal.Volume.from_name("llm-serving-p1-models", create_if_missing=True)
 results_volume = modal.Volume.from_name(
     "llm-serving-p1-results-v2", create_if_missing=True, version=2
@@ -148,9 +157,11 @@ def vllm_command(
     return command
 
 
-def point_configuration(  # pylint: disable=too-many-arguments
+def point_configuration(  # pylint: disable=too-many-arguments,too-many-locals
     workload: str, concurrency: int, repeat: int, model_format: str = "bf16",
-    setting: str = "baseline", *, measured_seconds: int = MEASURED_SECONDS) -> dict[str, object]:
+    setting: str = "baseline", *, measured_seconds: int = MEASURED_SECONDS,
+    gpu: str = GPU_NAME,
+) -> dict[str, object]:
     """Identify one immutable model point before spending GPU time."""
     if workload not in POINT_WORKLOAD_TOKENS:
         raise ValueError(f"unknown workload: {workload}")
@@ -163,13 +174,20 @@ def point_configuration(  # pylint: disable=too-many-arguments
         raise ValueError("measured_seconds must be 60, 300, 600, 900, or 1200")
     if setting not in POINT_SETTINGS:
         raise ValueError(f"unknown setting: {setting}")
+    if gpu not in (GPU_NAME, P3_GPU_NAME):
+        raise ValueError(f"unknown GPU: {gpu}")
+    if gpu == P3_GPU_NAME:
+        if model_format not in ("bf16", "awq") or setting != "baseline" or workload not in (
+            "chat", "rag"
+        ):
+            raise ValueError("P3 accepts only BF16/AWQ chat/RAG baselines")
     cache_mode, speculation_mode, max_num_seqs = POINT_SETTINGS[setting]
     if cache_mode == "on" and workload != "chat_prefix":
         raise ValueError("prefix caching treatment needs the shared-prefix workload")
     model_name, revision, model_path = model_spec(model_format)
     prompt_tokens, output_tokens = POINT_WORKLOAD_TOKENS[workload]
     prefix_tokens = SHARED_PREFIX_TOKENS if workload == "chat_prefix" else 0
-    return {
+    configuration = {
         "model_format": model_format,
         "model": model_name,
         "model_revision": revision,
@@ -177,7 +195,7 @@ def point_configuration(  # pylint: disable=too-many-arguments
         "vllm_version": VLLM_VERSION,
         "transformers_version": TRANSFORMERS_VERSION,
         "guidellm_version": GUIDELLM_VERSION,
-        "gpu": GPU_NAME,
+        "gpu": gpu,
         "dtype": "bfloat16",
         "thinking_enabled": IS_THINKING_ENABLED,
         "server_command": vllm_command(model_path, model_name, setting),
@@ -200,6 +218,50 @@ def point_configuration(  # pylint: disable=too-many-arguments
         "ttft_slo_seconds": TTFT_SLO_SECONDS,
         "itl_slo_seconds": ITL_SLO_SECONDS,
     }
+    if gpu == P3_GPU_NAME:
+        configuration["cpu_cores"] = P3_CPU_CORES
+        configuration["memory_gib"] = P3_MEMORY_GIB
+    return configuration
+
+
+def validate_rate_snapshot(rate_snapshot: dict[str, object] | None) -> None:
+    """Require explicit unit rates and their observation time before A10 spending."""
+    if not isinstance(rate_snapshot, dict) or set(rate_snapshot) != {
+        "gpu_dollars_per_second", "cpu_dollars_per_core_second",
+        "memory_dollars_per_gib_second", "observed_utc", "source",
+    }:
+        raise ValueError("P3 requires a complete rate snapshot")
+    if rate_snapshot["source"] != "https://modal.com/pricing":
+        raise ValueError("P3 rate source must be Modal pricing")
+    for field in ("gpu_dollars_per_second", "cpu_dollars_per_core_second",
+                  "memory_dollars_per_gib_second"):
+        amount = rate_snapshot[field]
+        if isinstance(amount, bool) or not isinstance(amount, (int, float)) or not math.isfinite(
+            amount
+        ) or amount <= 0:
+            raise ValueError(f"invalid P3 rate: {field}")
+    observed = rate_snapshot["observed_utc"]
+    if not isinstance(observed, str):
+        raise ValueError("invalid P3 rate observation time")
+    try:
+        observed_at = datetime.fromisoformat(observed.replace("Z", "+00:00"))
+    except ValueError as error:
+        raise ValueError("invalid P3 rate observation time") from error
+    if observed_at.tzinfo is None or observed_at.utcoffset() != timezone.utc.utcoffset(None):
+        raise ValueError("P3 rate observation time must be UTC")
+
+
+def p3_all_in_hourly_dollars(
+    rate_snapshot: dict[str, object], cpu_cores: int = P3_CPU_CORES,
+    memory_gib: int = P3_MEMORY_GIB,
+) -> float:
+    """Include the A10, four CPU cores, and 16 GiB at per-second unit prices."""
+    validate_rate_snapshot(rate_snapshot)
+    return 3600 * (
+        rate_snapshot["gpu_dollars_per_second"]
+        + cpu_cores * rate_snapshot["cpu_dollars_per_core_second"]
+        + memory_gib * rate_snapshot["memory_dollars_per_gib_second"]
+    )
 
 
 def point_path(results_root: Path, configuration: dict[str, object]) -> Path:
@@ -208,7 +270,8 @@ def point_path(results_root: Path, configuration: dict[str, object]) -> Path:
         f"{configuration['workload']}-c{configuration['concurrency']}"
         f"-r{configuration['repeat']}"
     )
-    return results_root / "p1" / configuration_hash(configuration) / f"{point_name}.json"
+    phase = "p3" if configuration["gpu"] == P3_GPU_NAME else "p1"
+    return results_root / phase / configuration_hash(configuration) / f"{point_name}.json"
 
 
 def point_guidellm_command(
@@ -510,12 +573,24 @@ def capture_metric(snapshot_path: Path, archive_path: Path) -> tuple[str, float]
     return snapshot, captured_unix
 
 
-def raw_hashes(raw_directory: Path) -> dict[str, str]:
+def raw_hashes(raw_directory: Path, gpu: str = GPU_NAME) -> dict[str, str]:
     """Bind every required artifact to the completion row."""
     return {
         name: hashlib.sha256((raw_directory / name).read_bytes()).hexdigest()
-        for name in RAW_FILES
+        for name in (P3_RAW_FILES if gpu == P3_GPU_NAME else RAW_FILES)
     }
+
+
+def observed_a10_name() -> str:
+    """Check the allocated device before the server starts."""
+    result = subprocess.run(
+        ["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"],
+        capture_output=True, text=True, timeout=15, check=True,
+    )
+    names = result.stdout.splitlines()
+    if len(names) != 1 or names[0] not in P3_GPU_MODELS:
+        raise ValueError(f"expected one A10 device, observed {names}")
+    return names[0]
 
 
 def gauge_peaks(archive: list[dict[str, object]]) -> dict[str, float | None]:
@@ -654,6 +729,32 @@ def validate_metrics_evidence(row: dict[str, object], raw_directory: Path) -> No
         raise ValueError("metrics gauge peaks mismatch")
 
 
+def validate_p3_evidence(
+    row: dict[str, object], configuration: dict[str, object], raw_directory: Path,
+) -> None:
+    """Bind the priced A10 configuration to an observed physical device."""
+    rates = json.loads((raw_directory / "rates.json").read_text(encoding="utf-8"))
+    validate_rate_snapshot(rates)
+    if row.get("rate_snapshot") != rates:
+        raise ValueError("P3 rate snapshot evidence mismatch")
+    if (configuration.get("cpu_cores") != P3_CPU_CORES
+            or configuration.get("memory_gib") != P3_MEMORY_GIB):
+        raise ValueError("P3 resource allocation mismatch")
+    if row.get("all_in_compute_dollars_per_hour") != p3_all_in_hourly_dollars(
+        rates, configuration["cpu_cores"],
+        configuration["memory_gib"],
+    ):
+        raise ValueError("P3 all-in compute rate mismatch")
+    hardware_name = json.loads((raw_directory / "hardware.json").read_text(
+        encoding="utf-8"
+    ))
+    actual_gpu_name = row.get("actual_gpu_name")
+    if actual_gpu_name not in P3_GPU_MODELS or hardware_name != {
+        "actual_gpu_name": actual_gpu_name,
+    }:
+        raise ValueError("P3 hardware evidence mismatch")
+
+
 def validate_point_row(row: dict[str, object], row_path: Path) -> None:
     """Reject a completion marker whose immutable raw bundle no longer agrees."""
     configuration = row.get("configuration")
@@ -678,7 +779,9 @@ def validate_point_row(row: dict[str, object], row_path: Path) -> None:
     if not raw_directory.is_relative_to((row_path.parent / "raw").resolve()):
         raise ValueError("raw directory escapes point")
     try:
-        if row.get("raw_sha256") != raw_hashes(raw_directory):
+        if configuration["gpu"] == P3_GPU_NAME:
+            validate_p3_evidence(row, configuration, raw_directory)
+        if row.get("raw_sha256") != raw_hashes(raw_directory, configuration["gpu"]):
             raise ValueError("raw artifact digest mismatch")
         if json.loads((raw_directory / "configuration.json").read_text(
             encoding="utf-8"
@@ -860,6 +963,8 @@ def build_point_row(
         configuration["measured_seconds"],
     )
     is_sufficient = p95_is_sufficient(parsed)
+    rates = (json.loads((raw_directory / "rates.json").read_text(encoding="utf-8"))
+             if configuration["gpu"] == P3_GPU_NAME else None)
     return {
         "configuration": configuration,
         "config_hash": configuration_hash(configuration),
@@ -871,7 +976,7 @@ def build_point_row(
         "target_output_tokens": configuration["output_tokens"],
         "attempt_id": attempt_id,
         "raw_directory": str(raw_directory.relative_to(row_path.parent)),
-        "raw_sha256": raw_hashes(raw_directory),
+        "raw_sha256": raw_hashes(raw_directory, configuration["gpu"]),
         "gauge_peaks": gauge_peaks(archive),
         "gpu_telemetry": summarize_gpu_samples(
             raw_directory / "gpu.jsonl", measured_start, measured_end,
@@ -881,6 +986,9 @@ def build_point_row(
         "goodput_tokens_per_second": slo_goodput([parsed]) if is_sufficient else None,
         "slo_qualified": slo_goodput([parsed]) > 0 if is_sufficient else None,
         "cost_dollars_per_million_output_tokens": None,
+        **({"rate_snapshot": rates,
+            "all_in_compute_dollars_per_hour": p3_all_in_hourly_dollars(rates)}
+           if rates is not None else {}),
         **capture,
         **parsed,
     }
@@ -888,9 +996,11 @@ def build_point_row(
 
 def run_benchmark_point(
     configuration: dict[str, object], model_path: Path, results_root: Path,
-    volume: modal.Volume,
+    volume: modal.Volume, rate_snapshot: dict[str, object] | None = None,
 ) -> dict[str, object]:
     """Run one discarded profile and one bounded measured point."""
+    if configuration["gpu"] == P3_GPU_NAME:
+        validate_rate_snapshot(rate_snapshot)
     volume.reload()
     row_path = point_path(results_root, configuration)
     previous = existing_point(row_path)
@@ -901,10 +1011,20 @@ def run_benchmark_point(
     attempt_id = f"{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}-{uuid4().hex}"
     raw_directory = row_path.parent / "raw" / f"{row_path.stem}-{attempt_id}"
     raw_directory.mkdir(parents=True, exist_ok=False)
+    if configuration["gpu"] == P3_GPU_NAME:
+        hardware_name = observed_a10_name()
+        (raw_directory / "hardware.json").write_text(
+            json.dumps({"actual_gpu_name": hardware_name}) + "\n", encoding="utf-8"
+        )
+        (raw_directory / "rates.json").write_text(
+            json.dumps(rate_snapshot, sort_keys=True) + "\n", encoding="utf-8"
+        )
     (raw_directory / "configuration.json").write_text(
         json.dumps(configuration, indent=2, sort_keys=True) + "\n", encoding="utf-8"
     )
     capture = execute_point_profiles(configuration, raw_directory)
+    if configuration["gpu"] == P3_GPU_NAME:
+        capture["actual_gpu_name"] = hardware_name
     row = build_point_row(configuration, row_path, raw_directory, capture, attempt_id)
     validate_point_row(row, row_path)
     volume.commit()
@@ -994,6 +1114,37 @@ def benchmark_point(  # pylint: disable=too-many-arguments
         return run_benchmark_point(
             configuration, Path(str(configuration["model_path"])),
             RESULTS_MOUNT, results_volume
+        )
+    except Exception:  # pylint: disable=broad-exception-caught
+        results_volume.commit()
+        raise
+
+
+@p3_app.function(
+    image=serving_image,
+    gpu=P3_GPU_NAME,
+    cpu=P3_CPU_CORES,
+    memory=P3_MEMORY_GIB * 1024,
+    volumes={str(MODEL_MOUNT): model_volume, str(RESULTS_MOUNT): results_volume},
+    timeout=POINT_FUNCTION_TIMEOUT_SECONDS,
+    min_containers=0,
+    max_containers=1,
+    scaledown_window=5,
+)
+def benchmark_a10(  # pylint: disable=too-many-arguments,too-many-positional-arguments
+    workload: str, concurrency: int, repeat: int, model_format: str,
+    measured_seconds: int, rate_snapshot: dict[str, object],
+) -> dict[str, object]:
+    """Run one P3 point on an A10 with explicit price and hardware evidence."""
+    try:
+        validate_rate_snapshot(rate_snapshot)
+        configuration = point_configuration(
+            workload, concurrency, repeat, model_format,
+            measured_seconds=measured_seconds, gpu=P3_GPU_NAME,
+        )
+        return run_benchmark_point(
+            configuration, Path(str(configuration["model_path"])),
+            RESULTS_MOUNT, results_volume, rate_snapshot,
         )
     except Exception:  # pylint: disable=broad-exception-caught
         results_volume.commit()

@@ -165,7 +165,9 @@ def validate_row_diagnostics(row: dict[str, object], path: str) -> None:
         raise ValueError(f"P1 row has invalid GPU utilization: {path}")
 
 
-def analyze_rows(rows: Iterable[dict[str, object]]) -> list[dict[str, object]]:
+def analyze_rows(
+    rows: Iterable[dict[str, object]], hourly_dollars: float = L4_HOURLY_DOLLARS,
+) -> list[dict[str, object]]:
     """Find conservative two-repeat SLO goodput by experimental group."""
     grouped = defaultdict(list)
     for row in rows:
@@ -175,10 +177,14 @@ def analyze_rows(rows: Iterable[dict[str, object]]) -> list[dict[str, object]]:
             if field not in ("concurrency", "repeat")
         }
         grouped[configuration_hash(group_configuration)].append(row)
-    return [summarize_group(key, group_rows) for key, group_rows in sorted(grouped.items())]
+    return [summarize_group(key, group_rows, hourly_dollars)
+            for key, group_rows in sorted(grouped.items())]
 
 
-def summarize_group(key: str, group_rows: list[dict[str, object]]) -> dict:
+def summarize_group(
+    key: str, group_rows: list[dict[str, object]],
+    hourly_dollars: float = L4_HOURLY_DOLLARS,
+) -> dict:
     """Keep all measured points while gating one conservative winner."""
     group_configuration = {
         field: setting for field, setting in group_rows[0]["configuration"].items()
@@ -216,7 +222,7 @@ def summarize_group(key: str, group_rows: list[dict[str, object]]) -> dict:
             ],
             "peak_waiting_requests": row["gauge_peaks"]["vllm:num_requests_waiting"],
             "estimated_dollars_per_million_output_tokens": (
-                dollars_per_million_output_tokens(L4_HOURLY_DOLLARS, output_rate)
+                dollars_per_million_output_tokens(hourly_dollars, output_rate)
                 if output_rate > 0 else None
             ),
         })
@@ -228,7 +234,7 @@ def summarize_group(key: str, group_rows: list[dict[str, object]]) -> dict:
         by_point[(concurrency, repeat)]["p95_evidence"] == "sufficient"
         for concurrency in EXPECTED_CONCURRENCIES for repeat in (0, 1)
     )
-    confirmed_points = confirmed_operating_points(by_point)
+    confirmed_points = confirmed_operating_points(by_point, hourly_dollars)
     grid_confirmed_points = [
         point for point in confirmed_points
         if point["concurrency"] in EXPECTED_CONCURRENCIES
@@ -255,7 +261,8 @@ def summarize_group(key: str, group_rows: list[dict[str, object]]) -> dict:
 
 
 def confirmed_operating_points(
-    by_point: dict[tuple[int, int], dict[str, object]]
+    by_point: dict[tuple[int, int], dict[str, object]],
+    hourly_dollars: float = L4_HOURLY_DOLLARS,
 ) -> list[dict[str, object]]:
     """List rates supported by two sufficient SLO repeats at one concurrency."""
     confirmed = []
@@ -269,7 +276,7 @@ def confirmed_operating_points(
                 "concurrency": concurrency,
                 "conservative_goodput_tokens_per_second": goodput,
                 "estimated_dollars_per_million_output_tokens": (
-                    dollars_per_million_output_tokens(L4_HOURLY_DOLLARS, goodput)
+                    dollars_per_million_output_tokens(hourly_dollars, goodput)
                 ),
             })
     return confirmed
