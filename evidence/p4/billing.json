@@ -1,0 +1,36 @@
+{
+  "observed_utc": "2026-11-07T05:26:31Z",
+  "source": "Modal app pages and workspace Usage & billing, Nov 1-30 2026",
+  "workspace_billing": {
+    "total_usage_usd": 20.19,
+    "credits_applied_usd": 20.19,
+    "cash_charges_usd": 0,
+    "remaining_credits_usd": 9.81,
+    "spend_limit_usd": 0
+  },
+  "new_p3_a10_apps": [
+    {"app_id": "ap-vDYXc5AQkblo9tSfW6jvuf", "purpose": "smoke", "displayed_usd": 0.10},
+    {"app_id": "ap-YCxTwlCuCfyzfoTjmrrXjq", "purpose": "BF16 chat 60-second curves", "displayed_usd": 0.48},
+    {"app_id": "ap-YlqZPSPentv7AAw2UdjabP", "purpose": "BF16 chat 300-second pair", "displayed_usd": 0.34},
+    {"app_id": "ap-RxcZkdBfUQdYm6xs5Ktari", "purpose": "BF16 RAG 60-second curves", "displayed_usd": 0.52},
+    {"app_id": "ap-HOnjBKGZZoHf77xAtIzUDE", "purpose": "AWQ chat 60-second curves", "displayed_usd": 0.53},
+    {"app_id": "ap-o8VsR5Y02eSNK66sHHQnMi", "purpose": "rejected A10G hardware attempt", "displayed_usd": 0},
+    {"app_id": "ap-t34GU4DyZTepIhBn7Z2MO2", "purpose": "AWQ RAG 60-second curves", "displayed_usd": 0.53},
+    {"app_id": "ap-q8XSBe7MjTBi5gaWH8Adsr", "purpose": "AWQ 300-second pairs, includes infrastructure preemption and retry", "displayed_usd": 0.73},
+    {"app_id": "ap-gSaQJZ05wIbQ3T8FLPaL74", "purpose": "BF16 RAG longer pairs", "displayed_usd": 1.62}
+  ],
+  "new_p3_l4_apps": [
+    {"app_id": "ap-hrlhlMKW7X5VQq4SQNTvAX", "purpose": "BF16 RAG concurrency 4, 600 seconds, repeat 0", "displayed_usd": 0.28},
+    {"app_id": "ap-jsiSo1NwHZhw7hWowl6rzP", "purpose": "BF16 RAG concurrency 4, 600 seconds, repeat 1", "displayed_usd": 0.28}
+  ],
+  "historical_l4_apps": [
+    {"app_id": "ap-OWvKyMeGdW6NKvJQwfiDIe", "displayed_usd": 0.97},
+    {"app_id": "ap-sm7uagY9ndwDtCWMizwxgv", "displayed_usd": 0.87},
+    {"app_id": "ap-SsnWZ6CuZRQ9G3qgMqnox9", "displayed_usd": 2.39},
+    {"app_id": "ap-EL6w2RNxJqWnlZ1O0tvfRN", "displayed_usd": 3.35}
+  ],
+  "new_p3_a10_apps_displayed_total_usd": 4.85,
+  "new_p3_l4_apps_displayed_total_usd": 0.56,
+  "new_p3_apps_displayed_total_usd": 5.41,
+  "notes": "App totals are dashboard amounts rounded to cents. They include startup, retries, and all points within each app, so they are not per-point steady-state cost estimates. Historical L4 apps are listed separately and were not newly charged during P3."
+}

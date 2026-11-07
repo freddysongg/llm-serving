@@ -1,0 +1,310 @@
+[
+  {
+    "object_id": "ap-2mx1DqKnJUBjdFRqd7gPRk",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.14151251"
+  },
+  {
+    "object_id": "ap-MQZrbp5f75LaMG1IRH9d6f",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.01087370"
+  },
+  {
+    "object_id": "ap-OWvKyMeGdW6NKvJQwfiDIe",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.97177106"
+  },
+  {
+    "object_id": "ap-SVfUqZsT9DyXHk5HLRwjtP",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.08276012"
+  },
+  {
+    "object_id": "ap-VURRRx1pBVKyAWOqtKrBvN",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.00802951"
+  },
+  {
+    "object_id": "ap-a5ZkgelA9aV0pcg4eLkveB",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.63850837"
+  },
+  {
+    "object_id": "ap-bbcx71mfNoNA4yPSV6mYHT",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.97151809"
+  },
+  {
+    "object_id": "ap-kdNOTLrloGSg5qIeBQaVmZ",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "1.06342468"
+  },
+  {
+    "object_id": "ap-mu62qWLW4qioOpcIJmQAVg",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "1.03079577"
+  },
+  {
+    "object_id": "ap-oi08zp7dn4lfmhozBLwKnU",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.00055687"
+  },
+  {
+    "object_id": "ap-rJxxQzIwknf61xlT79mT7D",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.10984085"
+  },
+  {
+    "object_id": "ap-sm7uagY9ndwDtCWMizwxgv",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.87328039"
+  },
+  {
+    "object_id": "ap-w1ZiTeXYLLMARKRW1fSqzS",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.00004406"
+  },
+  {
+    "object_id": "ap-x1pX3T1YeIRqDCZ4coCfhq",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.00610862"
+  },
+  {
+    "object_id": "ap-yML9xDFRsZfKgTjqcktZOw",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-04T00:00:00",
+    "cost": "0.00079085"
+  },
+  {
+    "object_id": "ap-2a6u2wc2ALrABQ2Q9g6Inj",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.00114150"
+  },
+  {
+    "object_id": "ap-EL6w2RNxJqWnlZ1O0tvfRN",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "3.34900867"
+  },
+  {
+    "object_id": "ap-FD7ZfNRdtFEPS1O50FNqCc",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.89544590"
+  },
+  {
+    "object_id": "ap-IoFoR7gP82UazB7p7ehlLr",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.00054406"
+  },
+  {
+    "object_id": "ap-SJMsWES1dfV8pstJztj4OB",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.00048706"
+  },
+  {
+    "object_id": "ap-SsnWZ6CuZRQ9G3qgMqnox9",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "2.38875523"
+  },
+  {
+    "object_id": "ap-YJrwvnsQHoxVhyS456WGuZ",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.86838478"
+  },
+  {
+    "object_id": "ap-a5ZkgelA9aV0pcg4eLkveB",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.40034280"
+  },
+  {
+    "object_id": "ap-f1NEDI3nFCnCbJ75HH19Ch",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.08106926"
+  },
+  {
+    "object_id": "ap-rI6aOpuajf7lXD4jwwM9gm",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.00045993"
+  },
+  {
+    "object_id": "ap-ugkNaNRdOuq5q9XWvEcJuz",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-05T00:00:00",
+    "cost": "0.00216049"
+  },
+  {
+    "object_id": "ap-JQELTWKWaA6MXWU2S4wIyf",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.24322200"
+  },
+  {
+    "object_id": "ap-JfAMWeVtIdETTuqCJ8AExG",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.09420287"
+  },
+  {
+    "object_id": "ap-O48ICJzcSZcntIH4jr1vAC",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.09993178"
+  },
+  {
+    "object_id": "ap-mIf2QWBEkmKSfR5W4bRtM3",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.09858650"
+  },
+  {
+    "object_id": "ap-rHPXUjQ4tCxDfrIur4suWt",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.24691705"
+  },
+  {
+    "object_id": "ap-sqn1rFWFr1PqQebFFgEhpI",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0E-8"
+  },
+  {
+    "object_id": "ap-yfFUbGr8EVRPA3B96sDLXV",
+    "description": "llm-serving-p2-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-06T00:00:00",
+    "cost": "0.09620580"
+  },
+  {
+    "object_id": "ap-HOnjBKGZZoHf77xAtIzUDE",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.53043438"
+  },
+  {
+    "object_id": "ap-RxcZkdBfUQdYm6xs5Ktari",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.51820906"
+  },
+  {
+    "object_id": "ap-YCxTwlCuCfyzfoTjmrrXjq",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.48277504"
+  },
+  {
+    "object_id": "ap-YlqZPSPentv7AAw2UdjabP",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.34242544"
+  },
+  {
+    "object_id": "ap-gSaQJZ05wIbQ3T8FLPaL74",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "1.61554782"
+  },
+  {
+    "object_id": "ap-hrlhlMKW7X5VQq4SQNTvAX",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.27736271"
+  },
+  {
+    "object_id": "ap-jsiSo1NwHZhw7hWowl6rzP",
+    "description": "llm-serving-p1-l4-smoke",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.27871855"
+  },
+  {
+    "object_id": "ap-o8VsR5Y02eSNK66sHHQnMi",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.00362664"
+  },
+  {
+    "object_id": "ap-q8XSBe7MjTBi5gaWH8Adsr",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.74404805"
+  },
+  {
+    "object_id": "ap-t34GU4DyZTepIhBn7Z2MO2",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.53320256"
+  },
+  {
+    "object_id": "ap-vDYXc5AQkblo9tSfW6jvuf",
+    "description": "llm-serving-p3-a10",
+    "environment": "main",
+    "interval_start": "2026-11-07T00:00:00",
+    "cost": "0.09757811"
+  }
+]

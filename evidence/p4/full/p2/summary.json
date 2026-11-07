@@ -1,0 +1,2350 @@
+{
+  "all_points_p95_sufficient": true,
+  "complete": true,
+  "custom_router_source_sha256": "969aaeb7a6c3e34c9c1c4cf7d8e0d5d0f152a4e1e4399697d6255948740f6717",
+  "expected_point_count": 32,
+  "matched_configuration": {
+    "expected_prompt_tokens": 509,
+    "guidellm_version": "0.8.1",
+    "guidellm_wrapper_sha256": "5df53967231c7fa8b234af17b0807baa2ec120d521418c77ef72e9fbadbc5d6f",
+    "input_token_lengths": [
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509,
+      509
+    ],
+    "itl_slo_seconds": 0.15,
+    "load_model": "closed_loop_fixed_requests",
+    "model": "Qwen/Qwen3-1.7B",
+    "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "output_tokens": 256,
+    "p95_min_samples": 100,
+    "prefix_family_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      7,
+      9,
+      5,
+      6,
+      14,
+      10,
+      12,
+      8,
+      1,
+      2,
+      13,
+      15,
+      4,
+      11,
+      0,
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      21,
+      17,
+      29,
+      28,
+      18,
+      20,
+      31,
+      26,
+      22,
+      27,
+      19,
+      30,
+      16,
+      25,
+      24,
+      23,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      44,
+      39,
+      32,
+      43,
+      46,
+      40,
+      45,
+      41,
+      38,
+      47,
+      33,
+      37,
+      35,
+      34,
+      36,
+      42,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      50,
+      58,
+      55,
+      60,
+      61,
+      48,
+      59,
+      63,
+      53,
+      57,
+      52,
+      56,
+      49,
+      54,
+      62,
+      51
+    ],
+    "render_chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "render_image": "vllm/vllm-openai-cpu@sha256:2990e8ea76ee828a523598922efda6bc06513d48bdf91cc280aae415c144f5ce",
+    "request_count": 128,
+    "request_sha256": "e30541004bcc5c03c962258c7310b7bf6f33dfdaf2894e595440f98e0a283cac",
+    "shared_source_sha256": {
+      "harness.py": "3dc9c9ff18ac174e71d90922f1eafaa3d9ab8d24463ff9e5c3abd3fe02e8b1f3",
+      "p2_benchmark.py": "d241793beed37aada3c241ccb7d7d011c158517c5495d8436e659edc0e9d8989",
+      "p2_guidellm.py": "5df53967231c7fa8b234af17b0807baa2ec120d521418c77ef72e9fbadbc5d6f",
+      "p2_simulator.py": "2e70ce7bbc08fedf6bc2a28aced6c240221df42cd6ef6dc938a5ab701b351345",
+      "uv.lock": "2ef42c0e9befe59d361e95b6bae23372201fb72375cf1c262d47cc425ec4a318"
+    },
+    "simulator_flags": [
+      "--max-model-len=4096",
+      "--latency-calculator=per-token",
+      "--prefill-overhead=50ms",
+      "--prefill-time-per-token=500us",
+      "--inter-token-latency=20ms",
+      "--time-factor-under-load=2",
+      "--seed=42"
+    ],
+    "simulator_image_id": "sha256:3d265ca42b18ed08b5b5b47bbf69d457a9336251482530dc6dce349d4177e046",
+    "system_phrase_repetitions": 9,
+    "tokenizer_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "trace_shuffle_seed": 42,
+    "trace_wave_size": 16,
+    "transformers_version": "5.8.1",
+    "ttft_slo_seconds": 3.0
+  },
+  "missing_points": [],
+  "observed_point_count": 32,
+  "policy_configuration_hashes": {
+    "least_waiting": "f93f52d87dec806fe5dbc7e59efddc0621f72ed9446781072e079f54e2fddf60",
+    "prefix_affinity": "71e3a37ded3f667cc612d3ca1e673a0e6b91d78a29d7febf8008c80ed07eb6f3",
+    "production_stack_prefixaware": "1f036cfe977d8cd7df771f59161a520de6eaa4f65a6215b7c74310f5a7745470",
+    "round_robin": "1b3cb10b3f099acb9806d8e064240b6a5e25abb000040cd737ca6768c313ae75"
+  },
+  "repeat_spread": [
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06286836935166994,
+        "min": 0.06286836935166994,
+        "span": 0.0
+      },
+      "concurrency": 1,
+      "goodput_tokens_per_second": {
+        "max": 41.91368224505027,
+        "min": 41.6179702169089,
+        "span": 0.29571202814136655
+      },
+      "itl_p95_seconds": {
+        "max": 0.0237549809848561,
+        "min": 0.02350015266268861,
+        "span": 0.0002548283221674927
+      },
+      "output_tokens_per_second": {
+        "max": 41.91368224505027,
+        "min": 41.6179702169089,
+        "span": 0.29571202814136655
+      },
+      "policy": "round_robin",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.387876033782959,
+        "min": 0.37270402908325195,
+        "span": 0.015172004699707031
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06286836935166994,
+        "min": 0.06286836935166994,
+        "span": 0.0
+      },
+      "concurrency": 2,
+      "goodput_tokens_per_second": {
+        "max": 86.20582284154979,
+        "min": 84.68989326118921,
+        "span": 1.5159295803605772
+      },
+      "itl_p95_seconds": {
+        "max": 0.02321767900504318,
+        "min": 0.022591384251912434,
+        "span": 0.0006262947531307447
+      },
+      "output_tokens_per_second": {
+        "max": 86.20582284154979,
+        "min": 84.68989326118921,
+        "span": 1.5159295803605772
+      },
+      "policy": "round_robin",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.40560364723205566,
+        "min": 0.3952980041503906,
+        "span": 0.010305643081665039
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06286836935166994,
+        "min": 0.06286836935166994,
+        "span": 0.0
+      },
+      "concurrency": 4,
+      "goodput_tokens_per_second": {
+        "max": 138.7378879881436,
+        "min": 137.6900323475059,
+        "span": 1.0478556406376924
+      },
+      "itl_p95_seconds": {
+        "max": 0.028137721267401,
+        "min": 0.027971713683184456,
+        "span": 0.00016600758421654593
+      },
+      "output_tokens_per_second": {
+        "max": 138.7378879881436,
+        "min": 137.6900323475059,
+        "span": 1.0478556406376924
+      },
+      "policy": "round_robin",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.5138099193572998,
+        "min": 0.4769890308380127,
+        "span": 0.03682088851928711
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06679764243614932,
+        "min": 0.06286836935166994,
+        "span": 0.003929273084479379
+      },
+      "concurrency": 8,
+      "goodput_tokens_per_second": {
+        "max": 199.91957579186726,
+        "min": 199.54671461763496,
+        "span": 0.37286117423229825
+      },
+      "itl_p95_seconds": {
+        "max": 0.03830943481594908,
+        "min": 0.0381414348003911,
+        "span": 0.00016800001555798
+      },
+      "output_tokens_per_second": {
+        "max": 199.91957579186726,
+        "min": 199.54671461763496,
+        "span": 0.37286117423229825
+      },
+      "policy": "round_robin",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 2.1774067878723145,
+        "min": 1.8459079265594482,
+        "span": 0.3314988613128662
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 1,
+      "goodput_tokens_per_second": {
+        "max": 43.71481506154097,
+        "min": 42.04539811986468,
+        "span": 1.669416941676289
+      },
+      "itl_p95_seconds": {
+        "max": 0.023663780735988245,
+        "min": 0.022262455435360182,
+        "span": 0.0014013253006280625
+      },
+      "output_tokens_per_second": {
+        "max": 43.71481506154097,
+        "min": 42.04539811986468,
+        "span": 1.669416941676289
+      },
+      "policy": "least_waiting",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.3953590393066406,
+        "min": 0.3868832588195801,
+        "span": 0.008475780487060547
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06679764243614932,
+        "min": 0.047151277013752456,
+        "span": 0.01964636542239686
+      },
+      "concurrency": 2,
+      "goodput_tokens_per_second": {
+        "max": 87.9153356162237,
+        "min": 87.78297223698556,
+        "span": 0.1323633792381429
+      },
+      "itl_p95_seconds": {
+        "max": 0.022132420072368545,
+        "min": 0.02187838460884842,
+        "span": 0.00025403546352012474
+      },
+      "output_tokens_per_second": {
+        "max": 87.9153356162237,
+        "min": 87.78297223698556,
+        "span": 0.1323633792381429
+      },
+      "policy": "least_waiting",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.39659595489501953,
+        "min": 0.3883380889892578,
+        "span": 0.008257865905761719
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06679764243614932,
+        "min": 0.05893909626719057,
+        "span": 0.007858546168958744
+      },
+      "concurrency": 4,
+      "goodput_tokens_per_second": {
+        "max": 141.6696978003643,
+        "min": 140.93883094437035,
+        "span": 0.730866855993952
+      },
+      "itl_p95_seconds": {
+        "max": 0.02827599562850653,
+        "min": 0.027200340757183,
+        "span": 0.0010756548713235295
+      },
+      "output_tokens_per_second": {
+        "max": 141.6696978003643,
+        "min": 140.93883094437035,
+        "span": 0.730866855993952
+      },
+      "policy": "least_waiting",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.640038013458252,
+        "min": 0.5006318092346191,
+        "span": 0.1394062042236328
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.07072691552062868,
+        "min": 0.06679764243614932,
+        "span": 0.003929273084479365
+      },
+      "concurrency": 8,
+      "goodput_tokens_per_second": {
+        "max": 205.16042963727503,
+        "min": 203.48918152351717,
+        "span": 1.671248113757855
+      },
+      "itl_p95_seconds": {
+        "max": 0.03841746741650152,
+        "min": 0.03719089077968223,
+        "span": 0.0012265766368192849
+      },
+      "output_tokens_per_second": {
+        "max": 205.16042963727503,
+        "min": 203.48918152351717,
+        "span": 1.671248113757855
+      },
+      "policy": "least_waiting",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 2.15374493598938,
+        "min": 0.6710920333862305,
+        "span": 1.4826529026031494
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 1,
+      "goodput_tokens_per_second": {
+        "max": 42.82198685861286,
+        "min": 42.682529380737904,
+        "span": 0.13945747787495577
+      },
+      "itl_p95_seconds": {
+        "max": 0.023163838480033127,
+        "min": 0.023078533247405407,
+        "span": 8.530523262771997e-05
+      },
+      "output_tokens_per_second": {
+        "max": 42.82198685861286,
+        "min": 42.682529380737904,
+        "span": 0.13945747787495577
+      },
+      "policy": "prefix_affinity",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.4166848659515381,
+        "min": 0.3882739543914795,
+        "span": 0.028410911560058594
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.07072691552062868,
+        "min": 0.06286836935166994,
+        "span": 0.007858546168958744
+      },
+      "concurrency": 2,
+      "goodput_tokens_per_second": {
+        "max": 87.86632809821083,
+        "min": 86.52922971514997,
+        "span": 1.3370983830608623
+      },
+      "itl_p95_seconds": {
+        "max": 0.022579082788205616,
+        "min": 0.022019686418421128,
+        "span": 0.000559396369784488
+      },
+      "output_tokens_per_second": {
+        "max": 87.86632809821083,
+        "min": 86.52922971514997,
+        "span": 1.3370983830608623
+      },
+      "policy": "prefix_affinity",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.4641687870025635,
+        "min": 0.39966893196105957,
+        "span": 0.0644998550415039
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.05893909626719057,
+        "min": 0.05893909626719057,
+        "span": 0.0
+      },
+      "concurrency": 4,
+      "goodput_tokens_per_second": {
+        "max": 142.73079850456395,
+        "min": 141.48777790334137,
+        "span": 1.2430206012225824
+      },
+      "itl_p95_seconds": {
+        "max": 0.0275176440968233,
+        "min": 0.026967925651400698,
+        "span": 0.0005497184454226027
+      },
+      "output_tokens_per_second": {
+        "max": 142.73079850456395,
+        "min": 141.48777790334137,
+        "span": 1.2430206012225824
+      },
+      "policy": "prefix_affinity",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.6283228397369385,
+        "min": 0.47937679290771484,
+        "span": 0.14894604682922363
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.06679764243614932,
+        "min": 0.05893909626719057,
+        "span": 0.007858546168958744
+      },
+      "concurrency": 8,
+      "goodput_tokens_per_second": {
+        "max": 203.98331552191007,
+        "min": 202.33536549280302,
+        "span": 1.6479500291070508
+      },
+      "itl_p95_seconds": {
+        "max": 0.03781863941865809,
+        "min": 0.03709905474793677,
+        "span": 0.000719584670721321
+      },
+      "output_tokens_per_second": {
+        "max": 203.98331552191007,
+        "min": 202.33536549280302,
+        "span": 1.6479500291070508
+      },
+      "policy": "prefix_affinity",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 2.7924821376800537,
+        "min": 2.311760902404785,
+        "span": 0.48072123527526855
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 1,
+      "goodput_tokens_per_second": {
+        "max": 42.95650501962086,
+        "min": 42.094565936289854,
+        "span": 0.8619390833310092
+      },
+      "itl_p95_seconds": {
+        "max": 0.023409541447957354,
+        "min": 0.02315851005853391,
+        "span": 0.00025103138942344366
+      },
+      "output_tokens_per_second": {
+        "max": 42.95650501962086,
+        "min": 42.094565936289854,
+        "span": 0.8619390833310092
+      },
+      "policy": "production_stack_prefixaware",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.3896520137786865,
+        "min": 0.38871288299560547,
+        "span": 0.0009391307830810547
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 2,
+      "goodput_tokens_per_second": {
+        "max": 76.0458820759315,
+        "min": 75.23746342041241,
+        "span": 0.8084186555190911
+      },
+      "itl_p95_seconds": {
+        "max": 0.02907840878355737,
+        "min": 0.028692439958161,
+        "span": 0.00038596882539636973
+      },
+      "output_tokens_per_second": {
+        "max": 76.0458820759315,
+        "min": 75.23746342041241,
+        "span": 0.8084186555190911
+      },
+      "policy": "production_stack_prefixaware",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.44620370864868164,
+        "min": 0.43844127655029297,
+        "span": 0.007762432098388672
+      }
+    },
+    {
+      "both_repeats_slo_qualified": true,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 4,
+      "goodput_tokens_per_second": {
+        "max": 128.47806430822035,
+        "min": 127.43695140576658,
+        "span": 1.0411129024537757
+      },
+      "itl_p95_seconds": {
+        "max": 0.03620953279383042,
+        "min": 0.03563906258227778,
+        "span": 0.00057047021155264
+      },
+      "output_tokens_per_second": {
+        "max": 128.47806430822035,
+        "min": 127.43695140576658,
+        "span": 1.0411129024537757
+      },
+      "policy": "production_stack_prefixaware",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 0.5475437641143799,
+        "min": 0.5323209762573242,
+        "span": 0.015222787857055664
+      }
+    },
+    {
+      "both_repeats_slo_qualified": false,
+      "cache_hit_ratio": {
+        "max": 0.12573673870333987,
+        "min": 0.12573673870333987,
+        "span": 0.0
+      },
+      "concurrency": 8,
+      "goodput_tokens_per_second": {
+        "max": 0.0,
+        "min": 0.0,
+        "span": 0.0
+      },
+      "itl_p95_seconds": {
+        "max": 0.04304416506898169,
+        "min": 0.04298095703125,
+        "span": 6.320803773168793e-05
+      },
+      "output_tokens_per_second": {
+        "max": 181.21998739298394,
+        "min": 176.33790224274878,
+        "span": 4.882085150235156
+      },
+      "policy": "production_stack_prefixaware",
+      "repeat_count": 2,
+      "ttft_p95_seconds": {
+        "max": 6.563982963562012,
+        "min": 6.537160873413086,
+        "span": 0.02682209014892578
+      }
+    }
+  ],
+  "runs": [
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 774,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 774,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "82ff13bf38cfc9519bacc880fa2436f06c5d3e79876cc4e6ee5181d2e5576db2",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 41.91368224505027,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02350015266268861,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 41.91368224505027,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 0,
+      "row_path": "p2/82ff13bf38cfc9519bacc880fa2436f06c5d3e79876cc4e6ee5181d2e5576db2/round_robin-c1-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.387876033782959,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 778,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 778,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "00a9326bdebdd5d56782f84b2f6a3a76e93aada775e2e39f8ecc7db83e9add8d",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 41.6179702169089,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.0237549809848561,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 41.6179702169089,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 1,
+      "row_path": "p2/00a9326bdebdd5d56782f84b2f6a3a76e93aada775e2e39f8ecc7db83e9add8d/round_robin-c1-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.37270402908325195,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 384,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 384,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "9b5c3fd4d1751179beda76a14f5f9022125e2d0c666bb0f49ff346ccef534a44",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 86.20582284154979,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.022591384251912434,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 86.20582284154979,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 0,
+      "row_path": "p2/9b5c3fd4d1751179beda76a14f5f9022125e2d0c666bb0f49ff346ccef534a44/round_robin-c2-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3952980041503906,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 390,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 390,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "16d53e9f48700a9d32fdc2e7b426433b6f788bbeddd309f530f47b559c6226b3",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 84.68989326118921,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02321767900504318,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 84.68989326118921,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 1,
+      "row_path": "p2/16d53e9f48700a9d32fdc2e7b426433b6f788bbeddd309f530f47b559c6226b3/round_robin-c2-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.40560364723205566,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 243,
+          "peak_running_requests": 3.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 243,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "b44df984e30578944c7e8ba72487bd23f6ccd45b11c8a998e18293cf49da8d3d",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 138.7378879881436,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.028137721267401,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 138.7378879881436,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 3.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 0,
+      "row_path": "p2/b44df984e30578944c7e8ba72487bd23f6ccd45b11c8a998e18293cf49da8d3d/round_robin-c4-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.4769890308380127,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 243,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 243,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "b5f0aeb404b4a499c91e0958b41e8fa601d6fdf532fd58d7da8f704693dab3ec",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 137.6900323475059,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.027971713683184456,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 137.6900323475059,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 1,
+      "row_path": "p2/b5f0aeb404b4a499c91e0958b41e8fa601d6fdf532fd58d7da8f704693dab3ec/round_robin-c4-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 0.5138099193572998,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 173,
+          "peak_running_requests": 5.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 173,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06679764243614932,
+      "cache_hit_tokens": 4352.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "290725bca643e772c8cf3099f3488414aba3c32ff1685d0d1e3bbc39adc5ba31",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 199.91957579186726,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.0381414348003911,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 199.91957579186726,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 5.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 0,
+      "row_path": "p2/290725bca643e772c8cf3099f3488414aba3c32ff1685d0d1e3bbc39adc5ba31/round_robin-c8-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 2.1774067878723145,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 172,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 172,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "4113b914db22d78dbf0c2953db5ffa2e52dbf2d11228020daccf6e02513cbf69",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 199.54671461763496,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03830943481594908,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 199.54671461763496,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "round_robin",
+      "repeat": 1,
+      "row_path": "p2/4113b914db22d78dbf0c2953db5ffa2e52dbf2d11228020daccf6e02513cbf69/round_robin-c8-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 1.8459079265594482,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 8192.0,
+          "cache_query_tokens": 65152.0,
+          "index": 0,
+          "metrics_sample_count": 772,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 128
+        },
+        {
+          "cache_hit_ratio": null,
+          "cache_hit_tokens": 0,
+          "cache_query_tokens": 0,
+          "index": 1,
+          "metrics_sample_count": 772,
+          "peak_running_requests": 0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 0
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "7a516076e307ea3895ebe2e802378799437ff6f66fb4030033918abeaceec1ac",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 42.04539811986468,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.023663780735988245,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 42.04539811986468,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 0,
+      "row_path": "p2/7a516076e307ea3895ebe2e802378799437ff6f66fb4030033918abeaceec1ac/least_waiting-c1-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3953590393066406,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 8192.0,
+          "cache_query_tokens": 65152.0,
+          "index": 0,
+          "metrics_sample_count": 747,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 128
+        },
+        {
+          "cache_hit_ratio": null,
+          "cache_hit_tokens": 0,
+          "cache_query_tokens": 0,
+          "index": 1,
+          "metrics_sample_count": 747,
+          "peak_running_requests": 0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 0
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "57c87582d5f7c14938a9d5a6355becf4b8fba85b0ce0ee450fe1b525c0f6c48f",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 43.71481506154097,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.022262455435360182,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 43.71481506154097,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 1,
+      "row_path": "p2/57c87582d5f7c14938a9d5a6355becf4b8fba85b0ce0ee450fe1b525c0f6c48f/least_waiting-c1-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3868832588195801,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 378,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 378,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06679764243614932,
+      "cache_hit_tokens": 4352.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "9c451c49cfd327551818403ba90684316b07b3023c75856279bd8fbf86f5cf66",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 87.78297223698556,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.022132420072368545,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 87.78297223698556,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 0,
+      "row_path": "p2/9c451c49cfd327551818403ba90684316b07b3023c75856279bd8fbf86f5cf66/least_waiting-c2-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.39659595489501953,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.047151277013752456,
+          "cache_hit_tokens": 1536.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 376,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.047151277013752456,
+          "cache_hit_tokens": 1536.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 376,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.047151277013752456,
+      "cache_hit_tokens": 3072.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "ecb3e29930e0b4d7a2f4b1d7c37aa47b9f1d7432aa14b343cde0fd922445c982",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 87.9153356162237,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02187838460884842,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 87.9153356162237,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 1,
+      "row_path": "p2/ecb3e29930e0b4d7a2f4b1d7c37aa47b9f1d7432aa14b343cde0fd922445c982/least_waiting-c2-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3883380889892578,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 239,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 239,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.05893909626719057,
+      "cache_hit_tokens": 3840.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "7164645df0441c463faa4a2b91385d6898662fb5e3fba3e94b0d1979e0acc6e3",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 141.6696978003643,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02827599562850653,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 141.6696978003643,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 0,
+      "row_path": "p2/7164645df0441c463faa4a2b91385d6898662fb5e3fba3e94b0d1979e0acc6e3/least_waiting-c4-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.5006318092346191,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 241,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 241,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06679764243614932,
+      "cache_hit_tokens": 4352.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "09abd9048bb0e4c2a3b23e21a17180c15997662931bcfae60b3ada7e96581af7",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 140.93883094437035,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.027200340757183,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 140.93883094437035,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 1,
+      "row_path": "p2/09abd9048bb0e4c2a3b23e21a17180c15997662931bcfae60b3ada7e96581af7/least_waiting-c4-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 0.640038013458252,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.07072691552062868,
+          "cache_hit_tokens": 2304.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 171,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.07072691552062868,
+          "cache_hit_tokens": 2304.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 171,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.07072691552062868,
+      "cache_hit_tokens": 4608.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "927c2d44d42be533ee38a16371f8280feabc426c016c4d357d21818b2fafe2b5",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 203.48918152351717,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03719089077968223,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 203.48918152351717,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 0,
+      "row_path": "p2/927c2d44d42be533ee38a16371f8280feabc426c016c4d357d21818b2fafe2b5/least_waiting-c8-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 2.15374493598938,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 171,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 171,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06679764243614932,
+      "cache_hit_tokens": 4352.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "8e7828d1ea32067797253c4f627632badd9311044950bf9f59fd3d0154ed54c3",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 205.16042963727503,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03841746741650152,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 205.16042963727503,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "least_waiting",
+      "repeat": 1,
+      "row_path": "p2/8e7828d1ea32067797253c4f627632badd9311044950bf9f59fd3d0154ed54c3/least_waiting-c8-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.6710920333862305,
+      "ttft_sample_count": 120
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4224.0,
+          "cache_query_tokens": 33594.0,
+          "index": 0,
+          "metrics_sample_count": 761,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 66
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3968.0,
+          "cache_query_tokens": 31558.0,
+          "index": 1,
+          "metrics_sample_count": 761,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 62
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "69efb280ec441c84487ed96dae129888493812d632dc94f6fdede9a68b15f7a5",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 42.682529380737904,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.023163838480033127,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 42.682529380737904,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 0,
+      "row_path": "p2/69efb280ec441c84487ed96dae129888493812d632dc94f6fdede9a68b15f7a5/prefix_affinity-c1-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3882739543914795,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4224.0,
+          "cache_query_tokens": 33594.0,
+          "index": 0,
+          "metrics_sample_count": 758,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 66
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3968.0,
+          "cache_query_tokens": 31558.0,
+          "index": 1,
+          "metrics_sample_count": 758,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 62
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "05aa4b617df81ff969397f96918e0304e287d549fa0088527e5d8626b9fdeb26",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 42.82198685861286,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.023078533247405407,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 42.82198685861286,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 1,
+      "row_path": "p2/05aa4b617df81ff969397f96918e0304e287d549fa0088527e5d8626b9fdeb26/prefix_affinity-c1-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.4166848659515381,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.07072691552062868,
+          "cache_hit_tokens": 2304.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 380,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.07072691552062868,
+          "cache_hit_tokens": 2304.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 380,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.07072691552062868,
+      "cache_hit_tokens": 4608.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "0fc3dd6e2d95cf8602f1e12aaa7fdfd5218d7054bd3e090e594e0cb95c8db75f",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 86.52922971514997,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.022579082788205616,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 86.52922971514997,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 0,
+      "row_path": "p2/0fc3dd6e2d95cf8602f1e12aaa7fdfd5218d7054bd3e090e594e0cb95c8db75f/prefix_affinity-c2-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 0.4641687870025635,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 378,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06286836935166994,
+          "cache_hit_tokens": 2048.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 378,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06286836935166994,
+      "cache_hit_tokens": 4096.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "9394e40a0b288594a9a679b0fab5870e364d5e27da3fbec662ddd11bd4c52207",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 87.86632809821083,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.022019686418421128,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 87.86632809821083,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 1,
+      "row_path": "p2/9394e40a0b288594a9a679b0fab5870e364d5e27da3fbec662ddd11bd4c52207/prefix_affinity-c2-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.39966893196105957,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 238,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 238,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.05893909626719057,
+      "cache_hit_tokens": 3840.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "ad5310288c61db963fffb2688142c11ce1b54a1e67300d4f55a35f98f9a2b9be",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 142.73079850456395,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.026967925651400698,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 142.73079850456395,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 0,
+      "row_path": "p2/ad5310288c61db963fffb2688142c11ce1b54a1e67300d4f55a35f98f9a2b9be/prefix_affinity-c4-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.47937679290771484,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 239,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 239,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.05893909626719057,
+      "cache_hit_tokens": 3840.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "15aa507822a43255f45fd1a522f236f06363533b65c98da4fd323436ecb5ff57",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 141.48777790334137,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.0275176440968233,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 141.48777790334137,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 1,
+      "row_path": "p2/15aa507822a43255f45fd1a522f236f06363533b65c98da4fd323436ecb5ff57/prefix_affinity-c4-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.6283228397369385,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 173,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.06679764243614932,
+          "cache_hit_tokens": 2176.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 173,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.06679764243614932,
+      "cache_hit_tokens": 4352.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "7e443003475e326353df7811bd5580f3df89f5c123fcdb0e501aa515b3758032",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 202.33536549280302,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03781863941865809,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 202.33536549280302,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 0,
+      "row_path": "p2/7e443003475e326353df7811bd5580f3df89f5c123fcdb0e501aa515b3758032/prefix_affinity-c8-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 2.311760902404785,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 172,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.05893909626719057,
+          "cache_hit_tokens": 1920.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 172,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.05893909626719057,
+      "cache_hit_tokens": 3840.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "8fec9cc7150766a04dd168ac68d9d97a78950368d68b7a1543ec34ffbbd1df0c",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 203.98331552191007,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03709905474793677,
+      "itl_sample_count": 32640,
+      "measured_requests": 128,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 203.98331552191007,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "prefix_affinity",
+      "repeat": 1,
+      "row_path": "p2/8fec9cc7150766a04dd168ac68d9d97a78950368d68b7a1543ec34ffbbd1df0c/prefix_affinity-c8-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 128,
+      "ttft_p95_seconds": 2.7924821376800537,
+      "ttft_sample_count": 128
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4224.0,
+          "cache_query_tokens": 33594.0,
+          "index": 0,
+          "metrics_sample_count": 758,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 66
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3968.0,
+          "cache_query_tokens": 31558.0,
+          "index": 1,
+          "metrics_sample_count": 758,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 62
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "e5926cea7f87f18ac1c7efa655349618277b1be82c0a48159c1b9b169fc93885",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 42.95650501962086,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02315851005853391,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 42.95650501962086,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 0,
+      "row_path": "p2_reference/e5926cea7f87f18ac1c7efa655349618277b1be82c0a48159c1b9b169fc93885/reference-c1-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.3896520137786865,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4352.0,
+          "cache_query_tokens": 34612.0,
+          "index": 0,
+          "metrics_sample_count": 771,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 68
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3840.0,
+          "cache_query_tokens": 30540.0,
+          "index": 1,
+          "metrics_sample_count": 771,
+          "peak_running_requests": 1.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 60
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 1,
+      "config_hash": "dddc2ef7439d9597532bce655f93df88c20228c310af7b8fd691a82a53319b17",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 42.094565936289854,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.023409541447957354,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 42.094565936289854,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 1.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 1,
+      "row_path": "p2_reference/dddc2ef7439d9597532bce655f93df88c20228c310af7b8fd691a82a53319b17/reference-c1-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.38871288299560547,
+      "ttft_sample_count": 127
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3456.0,
+          "cache_query_tokens": 27486.0,
+          "index": 0,
+          "metrics_sample_count": 437,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 54
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4736.0,
+          "cache_query_tokens": 37666.0,
+          "index": 1,
+          "metrics_sample_count": 437,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 74
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "640e1aa0c3c2fbdd5710cc4135f72127e275521a8714ee40b1cd97e0fe8376cb",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 75.23746342041241,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.028692439958161,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 75.23746342041241,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 0,
+      "row_path": "p2_reference/640e1aa0c3c2fbdd5710cc4135f72127e275521a8714ee40b1cd97e0fe8376cb/reference-c2-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.43844127655029297,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4224.0,
+          "cache_query_tokens": 33594.0,
+          "index": 0,
+          "metrics_sample_count": 433,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 66
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3968.0,
+          "cache_query_tokens": 31558.0,
+          "index": 1,
+          "metrics_sample_count": 433,
+          "peak_running_requests": 2.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 62
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 2,
+      "config_hash": "4543c95690552e31da42a2b92f5d79e58fd5c3cea0948b559ed22c76481cdf38",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 76.0458820759315,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.02907840878355737,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 76.0458820759315,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 2.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 1,
+      "row_path": "p2_reference/4543c95690552e31da42a2b92f5d79e58fd5c3cea0948b559ed22c76481cdf38/reference-c2-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.44620370864868164,
+      "ttft_sample_count": 126
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4096.0,
+          "cache_query_tokens": 32576.0,
+          "index": 0,
+          "metrics_sample_count": 263,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4096.0,
+          "cache_query_tokens": 32576.0,
+          "index": 1,
+          "metrics_sample_count": 263,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 64
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "4414d57f38a29de63c9af37889fad721ed2c4ab2b471e451becdb8450643d805",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 127.43695140576658,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03563906258227778,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 127.43695140576658,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 0,
+      "row_path": "p2_reference/4414d57f38a29de63c9af37889fad721ed2c4ab2b471e451becdb8450643d805/reference-c4-r0.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.5323209762573242,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4608.0,
+          "cache_query_tokens": 36648.0,
+          "index": 0,
+          "metrics_sample_count": 261,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 72
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3584.0,
+          "cache_query_tokens": 28504.0,
+          "index": 1,
+          "metrics_sample_count": 261,
+          "peak_running_requests": 4.0,
+          "peak_waiting_requests": 0,
+          "selected_requests": 56
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 4,
+      "config_hash": "252d15182ed9da9fb645bdb4793fe9500d8b9296250ef1224b23ea410e6f847d",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 128.47806430822035,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.03620953279383042,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 128.47806430822035,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 4.0,
+      "peak_waiting_requests": 0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 1,
+      "row_path": "p2_reference/252d15182ed9da9fb645bdb4793fe9500d8b9296250ef1224b23ea410e6f847d/reference-c4-r1.json",
+      "slo_qualified": true,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 0.5475437641143799,
+      "ttft_sample_count": 124
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3712.0,
+          "cache_query_tokens": 29522.0,
+          "index": 0,
+          "metrics_sample_count": 189,
+          "peak_running_requests": 5.0,
+          "peak_waiting_requests": 1.0,
+          "selected_requests": 58
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4480.0,
+          "cache_query_tokens": 35630.0,
+          "index": 1,
+          "metrics_sample_count": 189,
+          "peak_running_requests": 5.0,
+          "peak_waiting_requests": 3.0,
+          "selected_requests": 70
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "f411ec2b117093e7aa6b251a43de2404f4ea0390147ea41ebf315829537f21d5",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 0.0,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.04298095703125,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 181.21998739298394,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 5.0,
+      "peak_waiting_requests": 3.0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 0,
+      "row_path": "p2_reference/f411ec2b117093e7aa6b251a43de2404f4ea0390147ea41ebf315829537f21d5/reference-c8-r0.json",
+      "slo_qualified": false,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 6.537160873413086,
+      "ttft_sample_count": 120
+    },
+    {
+      "backends": [
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 4992.0,
+          "cache_query_tokens": 39702.0,
+          "index": 0,
+          "metrics_sample_count": 194,
+          "peak_running_requests": 5.0,
+          "peak_waiting_requests": 3.0,
+          "selected_requests": 78
+        },
+        {
+          "cache_hit_ratio": 0.12573673870333987,
+          "cache_hit_tokens": 3200.0,
+          "cache_query_tokens": 25450.0,
+          "index": 1,
+          "metrics_sample_count": 194,
+          "peak_running_requests": 5.0,
+          "peak_waiting_requests": 1.0,
+          "selected_requests": 50
+        }
+      ],
+      "cache_hit_ratio": 0.12573673870333987,
+      "cache_hit_tokens": 8192.0,
+      "cache_query_tokens": 65152.0,
+      "concurrency": 8,
+      "config_hash": "eed55658bdbc98e2a55a3edc72358c5858838dfd27b244453a08e9452aa8fd4c",
+      "errored_requests": 0,
+      "goodput_tokens_per_second": 0.0,
+      "incomplete_requests": 0,
+      "itl_p95_seconds": 0.04304416506898169,
+      "itl_sample_count": 32385,
+      "measured_requests": 127,
+      "metrics_scrape_failures": 0,
+      "offered_requests": 128,
+      "output_tokens_per_second": 176.33790224274878,
+      "p95_evidence": "sufficient",
+      "peak_running_requests": 5.0,
+      "peak_waiting_requests": 3.0,
+      "policy": "production_stack_prefixaware",
+      "repeat": 1,
+      "row_path": "p2_reference/eed55658bdbc98e2a55a3edc72358c5858838dfd27b244453a08e9452aa8fd4c/reference-c8-r1.json",
+      "slo_qualified": false,
+      "successful_requests": 127,
+      "ttft_p95_seconds": 6.563982963562012,
+      "ttft_sample_count": 121
+    }
+  ]
+}

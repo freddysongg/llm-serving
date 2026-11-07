@@ -1,0 +1,68 @@
+{
+  "cli_report": {
+    "app_usage_usd": {
+      "p1_final_1200s_batch": "3.34900867",
+      "p1_first_validated_bf16": "0.10984085",
+      "p1_later_l4_p3_counterpart_0": "0.27736271",
+      "p1_later_l4_p3_counterpart_1": "0.27871855",
+      "p1_later_l4_p3_counterparts_total": "0.55608126",
+      "p2_l4_overhead": "0.09993178",
+      "p3_a10_apps_total": "4.86784710",
+      "p3_a10_plus_later_l4_counterparts": "5.42392836"
+    },
+    "phase_unique_app_count": {
+      "p1": 21,
+      "p2": 13,
+      "p3": 9
+    },
+    "phase_usage_usd": {
+      "p1": "14.36783409",
+      "p2": "0.96492830",
+      "p3": "4.86784710"
+    },
+    "total_usage_usd": "20.20060949"
+  },
+  "cli_summary": {
+    "billed_cost_usd": "0E-8",
+    "credits_adjustment_usd": "-20.19000000",
+    "ephemeral_apps_breakdown_usd": "20.18601459",
+    "free_storage_adjustment_usd": "-0.30587762",
+    "metered_cost_usd": "20.51047256",
+    "network_egress_allowance_usd": "-0.01459493",
+    "source_command": "uv run --locked modal billing summary --for 2026-11 --json",
+    "summary_file": "summary.json",
+    "summary_file_written_utc": "2026-11-07T19:03:52+00:00",
+    "summary_sha256": "33c8a16ec4e555bb78442788040f0b2227e38ca70d9b971cf8540887c6f36dd3"
+  },
+  "dashboard_snapshot": {
+    "cash_spend_usd": "0.00",
+    "credits_applied_usd": "20.19",
+    "credits_remaining_usd": "9.81",
+    "included_network_egress_tib": "1.0",
+    "network_egress_gib": "0.36",
+    "observed_utc": "approximately 2026-11-07T19:00Z",
+    "source": "Refreshed Modal workspace Usage & billing Overview and Usage tabs; manual transcription",
+    "spend_limit_usd": "0.00",
+    "total_usage_usd": "20.19",
+    "usage_limit_usd": "42.50"
+  },
+  "reconciliation": {
+    "cli_report_minus_dashboard_total_usage_usd": "0.01060949",
+    "cli_report_minus_summary_ephemeral_apps_usd": "0.01459490",
+    "difference_after_egress_allowance_usd": "-3E-8",
+    "network_egress_allowance_usd": "0.01459493",
+    "note": "The report-to-dashboard gap is close to the network egress allowance: the report total minus the summary's ephemeral-app usage differs from that allowance by $0.00000003. The dashboard rounds the summary app usage to $20.19. The summary's displayed resource breakdown does not exactly sum to its metered total; its $0.00398542 residual is left unexplained.",
+    "summary_metered_minus_displayed_breakdown_usd": "0.00398542"
+  },
+  "source": {
+    "cost_meaning": "USD of metered Modal app usage before credits, not cash paid or steady-state dollars per million tokens",
+    "provider": "Modal",
+    "record_count": 44,
+    "report_command": "uv run --locked modal billing report --for 'this month' --json",
+    "report_coverage": "November 2026 through the CLI capture time; daily app intervals",
+    "report_file": "report.json",
+    "report_file_written_utc": "2026-11-07T19:00:49+00:00",
+    "report_sha256": "fbaafc186518bb5ff820ff2035bdd06da0a028721c79cb8ae1c9ab9a0f91aea9",
+    "unique_app_count": 43
+  }
+}

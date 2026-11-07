@@ -5,11 +5,14 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 from itertools import product
 from pathlib import Path
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from typing import Iterable
 from uuid import uuid4
 
-from harness import configuration_hash
+from harness import ITL_SLO_SECONDS, TTFT_SLO_SECONDS, configuration_hash
 from p2_benchmark import MIN_P95_SAMPLES, validate_point as validate_custom_point
 from p2_reference import REFERENCE_POLICY, validate_point as validate_reference_point
 
@@ -30,6 +33,12 @@ MATCH_FIELDS = (
 )
 HITS = "vllm:prefix_cache_hits_total"
 QUERIES = "vllm:prefix_cache_queries_total"
+PLOT_FIELDS = (
+    ("output_tokens_per_second", "Output tokens/s", 1),
+    ("ttft_p95_seconds", "p95 TTFT (s)", 1),
+    ("itl_p95_seconds", "p95 ITL (ms)", 1_000),
+    ("errored_requests", "Request errors", 1),
+)
 
 
 def load_rows(results_root: Path) -> list[tuple[Path, dict[str, object]]]:
@@ -248,6 +257,96 @@ def save_summary(summary: dict[str, object], output_path: Path) -> None:
         temporary.unlink(missing_ok=True)
 
 
+def plot_repeat(axes: Iterable, points: list[dict[str, object]],
+                repeat: int, color: str) -> None:
+    """Distinguish provisional tail samples from sufficient points."""
+    for axis, (field, _, multiplier) in zip(axes, PLOT_FIELDS):
+        axis.plot([point["concurrency"] for point in points],
+                  [point[field] * multiplier for point in points],
+                  color=color, label=f"Repeat {repeat}")
+        for point in points:
+            axis.scatter(point["concurrency"], point[field] * multiplier,
+                         marker="x" if point["p95_evidence"] == "provisional" else "o",
+                         color=color)
+
+
+def plot_policy(summary: dict[str, object], policy: str,
+                output_directory: Path) -> Path:
+    """Show both repeats and fixed latency targets across one policy curve."""
+    import matplotlib  # pylint: disable=import-outside-toplevel
+
+    matplotlib.use("Agg")
+    from matplotlib import pyplot  # pylint: disable=import-outside-toplevel
+
+    figure, axes = pyplot.subplots(2, 2, figsize=(10, 7), constrained_layout=True)
+    output_path = output_directory / f"{policy}-curve.png"
+    try:
+        for repeat, color in ((0, "tab:blue"), (1, "tab:orange")):
+            points = sorted((run for run in summary["runs"]
+                             if run["policy"] == policy and run["repeat"] == repeat),
+                            key=lambda run: run["concurrency"])
+            if points:
+                plot_repeat(axes.flat, points, repeat, color)
+        axes[0, 1].axhline(TTFT_SLO_SECONDS, color="red", linestyle="--")
+        axes[1, 0].axhline(ITL_SLO_SECONDS * 1_000, color="red", linestyle="--")
+        for axis, (_, label, _) in zip(axes.flat, PLOT_FIELDS):
+            axis.set_ylabel(label)
+            axis.set_xlabel("Target concurrency")
+            axis.set_xticks(CONCURRENCIES)
+            axis.grid(alpha=0.25)
+        if axes[0, 0].lines:
+            axes[0, 0].legend(title="o sufficient; x provisional")
+            figure.suptitle(f"P2 simulator / {policy}")
+        else:
+            figure.suptitle(f"P2 simulator / {policy} / no completed points")
+        figure.savefig(output_path, dpi=120)
+    finally:
+        pyplot.close(figure)
+    return output_path
+
+
+def publish_bundle(staged_directory: Path, output_path: Path) -> None:
+    """Restore the prior generated bundle if any final replacement fails."""
+    targets = tuple(output_path.parent / f"{policy}-curve.png"
+                    for policy in POLICIES) + (output_path,)
+    backups = {}
+    attempted = []
+    rollback_errors = []
+    try:
+        for target in targets:
+            if target.exists():
+                with (target.open("rb") as source_file,
+                      NamedTemporaryFile(prefix=f".{target.name}.", suffix=".bak",
+                                         dir=output_path.parent, delete=False) as backup_file):
+                    backups[target] = Path(backup_file.name)
+                    shutil.copyfileobj(source_file, backup_file)
+        try:
+            for target in targets:
+                attempted.append(target)
+                os.replace(staged_directory / target.name, target)
+        except OSError as publication_error:
+            for target in reversed(attempted):
+                try:
+                    if target in backups:
+                        os.replace(backups[target], target)
+                    else:
+                        target.unlink(missing_ok=True)
+                except OSError as rollback_error:
+                    rollback_errors.append(rollback_error)
+            if rollback_errors:
+                retained = ", ".join(str(backup) for backup in backups.values()
+                                     if backup.exists())
+                raise ExceptionGroup(
+                    f"P2 artifact rollback incomplete; retained backups: {retained}",
+                    [publication_error, *rollback_errors],
+                ) from publication_error
+            raise
+    finally:
+        if not rollback_errors:
+            for backup in backups.values():
+                backup.unlink(missing_ok=True)
+
+
 def main() -> None:
     """Validate published rows and save the current curve analysis."""
     parser = argparse.ArgumentParser(description=__doc__)
@@ -256,7 +355,15 @@ def main() -> None:
                         default=Path("results/p2-analysis/summary.json"))
     arguments = parser.parse_args()
     results_root = arguments.results_dir.resolve()
-    save_summary(analyze_rows(load_rows(results_root), results_root), arguments.output)
+    summary = analyze_rows(load_rows(results_root), results_root)
+    output_directory = arguments.output.parent
+    output_directory.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix=".p2-analysis-", dir=output_directory) as directory:
+        staged_directory = Path(directory)
+        save_summary(summary, staged_directory / arguments.output.name)
+        for policy in POLICIES:
+            plot_policy(summary, policy, staged_directory)
+        publish_bundle(staged_directory, arguments.output)
     print(arguments.output)
 
 

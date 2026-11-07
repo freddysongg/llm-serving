@@ -4,7 +4,7 @@
 
 Measure how much Qwen inference one GPU can serve while keeping latency acceptable, and what that capacity costs. The primary result is the highest measured output-token rate that satisfies the fixed latency limits, paired with estimated dollars per million output tokens. Publish full load curves, raw captures, configuration, and actual billing records so the conclusion can be challenged.
 
-P0 is a local simulator harness and is implemented. P1–P5 have phase specs; see [STATE.md](../STATE.md) for current progress and the [README](../README.md) for local commands. Planned GPU results are not claims of measured performance.
+P0–P3 have measured results with limits recorded in [STATE.md](../STATE.md). The P4 evidence audit and reproduction steps are published in the [README](../README.md#p4-full-evidence-and-offline-reproduction); P5 remains planned. Simulator results are not claims of GPU performance.
 
 ## Questions
 
@@ -26,7 +26,7 @@ flowchart LR
     G -->|raw report| H
     H --> R["Atomic result rows, raw captures, plots"]
   end
-  subgraph gpu["P1–P3 GPU study — planned"]
+  subgraph gpu["P1–P3 GPU study — measured, bounded"]
     M["Modal GPU: L4 or A10"] --> V["vLLM serving Qwen"]
     B["GPU harness and GuideLLM"] -->|direct P1/P3 requests| V
     B -->|P2 requests| X["P2 streaming router"]
@@ -34,12 +34,12 @@ flowchart LR
     V -->|responses and metrics| B
     B --> O["Measured results on Modal Volume"]
   end
-  R --> P["P4 analysis and publication"]
+  R --> P["P4 full P1–P3 evidence audit — published"]
   O --> P
   P --> Q["P5 targeted optimization — planned"]
 ```
 
-The P0 simulator checks the measurement path; its latency and throughput are not predictions for vLLM. The planned GPU path needs its own calibration. The router is a P2 experiment, not part of every P1 or P3 baseline.
+The P0 simulator checks the measurement path; its latency and throughput are not predictions for vLLM. The GPU results have their own sample-size and hardware limits. The router is a P2 experiment, not part of every P1 or P3 baseline.
 
 ## Measurement contract
 

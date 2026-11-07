@@ -1,0 +1,633 @@
+{
+  "analysis_summary": "summary.json",
+  "billing_ledger": "billing.json",
+  "pairs": [
+    {
+      "archive": "archives/bf16-rag-c4-600s.tar.gz",
+      "archive_bytes": 11958550,
+      "archive_sha256": "75aaa3c197d76f1940ffaf9e432bb843c4111e54dec31b29dcec1f9a311521a4",
+      "concurrency": 4,
+      "id": "bf16-rag-c4-600s",
+      "matched_configuration_hash": "2655086ff02338073e3e5f39e8e35e7d8aec1175dc34b2bdfe9396ff477d800e",
+      "measured_seconds": 600,
+      "model_format": "bf16",
+      "plots": {
+        "A10": "plots/group-101c657f74a4407fc4b1d3cac8dd209867ebfca203310212a3563e9950fd40b9.png",
+        "L4": "plots/group-92038b0831bc051594d4085471eba5caf18aa02142e2e6e8823b7622dcdf3133.png"
+      },
+      "recomputed": {
+        "A10": {
+          "estimated_dollars_per_million_output_tokens": 5.372132745795381,
+          "goodput_tokens_per_second": 73.32655737301172,
+          "worst_itl_p95_milliseconds": 49.260385072411005,
+          "worst_ttft_p95_seconds": 2.053004026412964
+        },
+        "L4": {
+          "estimated_dollars_per_million_output_tokens": 6.824952688362763,
+          "goodput_tokens_per_second": 45.40983859543013,
+          "worst_itl_p95_milliseconds": 81.25832811671884,
+          "worst_ttft_p95_seconds": 2.4569337368011475
+        }
+      },
+      "repeats": {
+        "A10": [
+          {
+            "actual_gpu_name": "NVIDIA A10G",
+            "archive_member": "p3/2a366151a7288942a6192cf615b847582f4dac42963254da0c34484966617f02/rag-c4-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/2a366151a7288942a6192cf615b847582f4dac42963254da0c34484966617f02/raw/rag-c4-r0-20261107T041247Z-5a773029f10e4c11b146af12d7e048aa",
+            "raw_sha256": {
+              "configuration.json": "8bd1ef6095966a38015ec6b31621920bac6d08b5ba26052f6d276d497135603f",
+              "discard.guidellm.json": "441a3f8b2b246008b9122426de538f43d80253b16f3f0b540f587db2f348c02c",
+              "discard.log": "2d1a81d1a5d14a5b0b07cb9614f17ac50f994d81f48521f42fcb5620e4a14b8d",
+              "gpu.jsonl": "45968c768b6f856a52c1131e9b45da810c9adf03e4b5f0a355b7552d6ac87c91",
+              "hardware.json": "cb78b13cf28d63890d9071852ffb37c054a5e1ed18b11be8f5cdea415b67f5fb",
+              "measured.guidellm.json": "cc11541bbb05311226f174f2b558df1553a50c163786b3e98ea9e782ac9b3ba1",
+              "measured.log": "49203f600d34eb542330616d8a016bb6c9f0931fa20bc1b63968deede89c8701",
+              "metrics.after.prom": "eec46ff7eb10adb8e974bb435b89f2f557249612b3b13b381031f758670bceca",
+              "metrics.before.prom": "ad0f080a9b439bd4551fd621ecaf2aae37b0d441370f11765d6b5e4651b1de8c",
+              "metrics.jsonl": "ee6e1fe85f409052d46dc5d396b04d49f9a30bfd91c43c1b191afd0a68cab948",
+              "rates.json": "49db168459e715069020be37783b2b9dfb6589a17aa41c314badb7ca3c9fe75e",
+              "server.log": "96e00038d987f0d56c7253f131a27ffc03f891319d7f0196040ba2558b78fa44"
+            },
+            "repeat": 0,
+            "row": "rows/p3/2a366151a7288942a6192cf615b847582f4dac42963254da0c34484966617f02/rag-c4-r0.json",
+            "ttft_sample_count": 220
+          },
+          {
+            "actual_gpu_name": "NVIDIA A10G",
+            "archive_member": "p3/b988ffc873b97b87285b6f4b212f54ba17bac92e5b4bb0d14a3b52fbd4144647/rag-c4-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/b988ffc873b97b87285b6f4b212f54ba17bac92e5b4bb0d14a3b52fbd4144647/raw/rag-c4-r1-20261107T042411Z-0ebc06ce6b4f4b918ec83939a8e3f395",
+            "raw_sha256": {
+              "configuration.json": "c9891a4633a1cd122f94a44a844202adc1bd2661c292fbc0e230b0aac2402801",
+              "discard.guidellm.json": "f7c7288d76b08fbd80a4282f46598a088e88262952e2d99fa25267d683f200e1",
+              "discard.log": "511ce48c1be59eafd35ff39374b11299ebe1a3aa14f26d7dc9f3bb28ddc8b2e6",
+              "gpu.jsonl": "a6f8a0b2aafd081633450371524a386eb2017f1b3595d97d1f9d40ebb1ae33da",
+              "hardware.json": "cb78b13cf28d63890d9071852ffb37c054a5e1ed18b11be8f5cdea415b67f5fb",
+              "measured.guidellm.json": "4e7fb020b13906624417f8f3a44efcf47c80c08dd18de3cec25f846a16cb0224",
+              "measured.log": "068e5fe2a923c7003854f475d2fe29880d9b000b2bf2e46d17309f4b5fb64b5f",
+              "metrics.after.prom": "91606336cb2a96d59731cb216c02b80296e058ff6792969c2b4d05a65835d11a",
+              "metrics.before.prom": "5a5ff6a25ebef318c17c800d2db0ea40f1c955c86f3ea0c159d7b8f43ae166b3",
+              "metrics.jsonl": "24fc005a5e7a2178c617bd56d74a4a8134796c32d0d1993463c6116c612511b7",
+              "rates.json": "49db168459e715069020be37783b2b9dfb6589a17aa41c314badb7ca3c9fe75e",
+              "server.log": "39dd58f651668164a7c5a4d246b9fe59c286c4f196de4ac3e9a789af42a96482"
+            },
+            "repeat": 1,
+            "row": "rows/p3/b988ffc873b97b87285b6f4b212f54ba17bac92e5b4bb0d14a3b52fbd4144647/rag-c4-r1.json",
+            "ttft_sample_count": 220
+          }
+        ],
+        "L4": [
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/0e9524eaaf34fe85c3f77fc09f951a3e9989056de6986e9b6628596e0337b876/rag-c4-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/0e9524eaaf34fe85c3f77fc09f951a3e9989056de6986e9b6628596e0337b876/raw/rag-c4-r0-20261107T044054Z-de57915897624390bfa745bfa9569bbb",
+            "raw_sha256": {
+              "configuration.json": "a90f57e03ee4f624e67a9e9d7dc4b31bf447fe700b258c51e0626ce38d7fe0fb",
+              "discard.guidellm.json": "dd139af7500ad40232e2c41099a685f1dc6d47efebf98ef9f6f3186b578147a9",
+              "discard.log": "11dd8880e1079df89c7ab038fc21e0b3fe662167681c76c83ec3040a8b531131",
+              "gpu.jsonl": "708e5cc91586a2c350399ce6e5554e445bf3c44166e7b54c760f3797f0f96cb1",
+              "measured.guidellm.json": "f6236d110404259617bd719a5bc5212b25a432c0a06a0ce4b078cce9e3c2946a",
+              "measured.log": "74f338ef54fa0fce0c8f5ae99a850ddcbb8d78819df3305df5fca5c9a07d4119",
+              "metrics.after.prom": "d0e163c1d14e3794142d4f95b49500cd8305a50f8aaba7d23bfa8a9aaf23c516",
+              "metrics.before.prom": "182ae97419a23c64282b8a4a48e54cbb9d0971cad1bffbfffd94cb6b3604eb17",
+              "metrics.jsonl": "ace85046274e55f5310359bf6d2d552ba49d109867b11263fdef723283e0abb4",
+              "server.log": "269541372da9fbdd571835d7946fdc8e4e710785ccd5c26209637c9879b8e483"
+            },
+            "repeat": 0,
+            "row": "rows/p1/0e9524eaaf34fe85c3f77fc09f951a3e9989056de6986e9b6628596e0337b876/rag-c4-r0.json",
+            "ttft_sample_count": 140
+          },
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/32bc2de817bade6a2784756d330614791a9a0cadbcc87851f7374c935da17cc7/rag-c4-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/32bc2de817bade6a2784756d330614791a9a0cadbcc87851f7374c935da17cc7/raw/rag-c4-r1-20261107T050758Z-e31c3947e0704372b0125b90320392fe",
+            "raw_sha256": {
+              "configuration.json": "c7f48cf0f4dbb4a577c34903d2131d25235b881eb895702bf08fdc5b211efabf",
+              "discard.guidellm.json": "34e614a8fe809309ca3a5dc6252091691e0028c4aa0739d2602610aacc374795",
+              "discard.log": "95088546c148fde300a53b5860a5faef0ba2fd5f15d6a16ad3080e74f15f241b",
+              "gpu.jsonl": "b283df7698409b753604fe88af946ad1fec0002a1f03bbc8bf7c09871c83765b",
+              "measured.guidellm.json": "24a7895bf7e7f427ca53202fbea1d1a91c46e3d48ef6524852feac4b53f3e4d8",
+              "measured.log": "84779df278d8d10db44ccd8cf27539a1650c6c6c80094a3166660fa39ce89638",
+              "metrics.after.prom": "ac480331c93f9c1835fab74577cf84df6892a3ede735adc80a5efd79d2d0f758",
+              "metrics.before.prom": "c0a34a698327f17e7d0552767002b05fe25cf5b22441e6c3e6b955deec86b779",
+              "metrics.jsonl": "d0d9162a3a3092673c154749854f89532545d8a40254e8bdcde213e24c1b10cc",
+              "server.log": "df4c3164885ee498f1439ffc5037537ab05306f4d913f4ee53c75de3f613cb82"
+            },
+            "repeat": 1,
+            "row": "rows/p1/32bc2de817bade6a2784756d330614791a9a0cadbcc87851f7374c935da17cc7/rag-c4-r1.json",
+            "ttft_sample_count": 140
+          }
+        ]
+      },
+      "workload": "rag"
+    },
+    {
+      "archive": "archives/awq-chat-c8-300s.tar.gz",
+      "archive_bytes": 6713072,
+      "archive_sha256": "51dfb794f59878eea05d844f96ee24be8804a8380770f58142c02b4284a68fc4",
+      "concurrency": 8,
+      "id": "awq-chat-c8-300s",
+      "matched_configuration_hash": "2ec36386ec902a14d64163c14a4753424254ee316eba69bd3744f857fae07bb3",
+      "measured_seconds": 300,
+      "model_format": "awq",
+      "plots": {
+        "A10": "plots/group-08facde29311293497e75c376350ced7b0cede9b3ebe0c229780dfa7c17f5837.png",
+        "L4": "plots/group-b13db255a37fbe57bec5fd9bb987160af88e60ec3397559f04f1a3fcbc98767b.png"
+      },
+      "recomputed": {
+        "A10": {
+          "estimated_dollars_per_million_output_tokens": 0.898397089839797,
+          "goodput_tokens_per_second": 438.4698085678841,
+          "worst_itl_p95_milliseconds": 17.67381873785281,
+          "worst_ttft_p95_seconds": 0.9966168403625488
+        },
+        "L4": {
+          "estimated_dollars_per_million_output_tokens": 1.1350874197747165,
+          "goodput_tokens_per_second": 273.03623897224634,
+          "worst_itl_p95_milliseconds": 28.415589239083083,
+          "worst_ttft_p95_seconds": 1.2516818046569824
+        }
+      },
+      "repeats": {
+        "A10": [
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/27edabb858eb833e0d99a6cb8a75c8c756ae96438bf633009cd5114a15028b09/chat-c8-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/27edabb858eb833e0d99a6cb8a75c8c756ae96438bf633009cd5114a15028b09/raw/chat-c8-r0-20261107T025217Z-18200ab245f545429725565b7fbfd420",
+            "raw_sha256": {
+              "configuration.json": "267a0c3098a1cd2f258794e8fbe858a64298177c0b40aab1f85d8b996a4c1d55",
+              "discard.guidellm.json": "46792d76ec16353516c62762acdcffada3ebcbe0076bf674a01c17da17bfed4a",
+              "discard.log": "34fbb367f669e81c5892e9c821a3aee544e059ee18033fa3dbfffbce92643955",
+              "gpu.jsonl": "da4d25642c3a5aff290be4f3ac19270f7b258feef8ec778fc9569a2b5d660c19",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "5bf140089a9c06eeef1bceaa4a4c692968838aa4978818f83effcc169ea3ec84",
+              "measured.log": "018babe153d9bb2ea864f8018d5de76ef1e9201fadfb639d76518712d4ead6f0",
+              "metrics.after.prom": "6ca9a44a852a08a8cb25f7db6dc660759c997f2b90a535f7eec56925f44c512d",
+              "metrics.before.prom": "e7ab60b2895fffb5be372570f143d2317ceb1aebbb92ae23c6a8cf366a26ee51",
+              "metrics.jsonl": "45fec3a02a243ec4fb2c1628d059a7406791806b2b96df79eaa60c9e5db6e5ad",
+              "rates.json": "06f76da99409df8d2bef3baaa1218419c7f5ed273ab022a865dfffdc92c809a2",
+              "server.log": "831b6ba83a1e2fc0cafdac93823f60343948ad6c1cfc2f357c96ae6cf732a622"
+            },
+            "repeat": 0,
+            "row": "rows/p3/27edabb858eb833e0d99a6cb8a75c8c756ae96438bf633009cd5114a15028b09/chat-c8-r0.json",
+            "ttft_sample_count": 520
+          },
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/25f05c0fce016a7655c46eb3416dc58e68b3a226cfbd18f254d0b8b31bdf7461/chat-c8-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/25f05c0fce016a7655c46eb3416dc58e68b3a226cfbd18f254d0b8b31bdf7461/raw/chat-c8-r1-20261107T030015Z-4c40a2d7bef3497cb1df6fe3db28a7cd",
+            "raw_sha256": {
+              "configuration.json": "32a940af382945328865e61eca26df8618e7cd723ba22299f7c4995d1d3385ea",
+              "discard.guidellm.json": "52650defe5c4f73ba0f1ca51ff0227a7f0a45c100465ff5be788812e08a92622",
+              "discard.log": "aa1bd6c5b344104492c6ed138c041a3fca3d709c613a86906f8158b1e0fcfe6b",
+              "gpu.jsonl": "13640078ec1037927e0a30cb7337aac4dde97bb4d6885de6615df146264961f4",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "42801bbe2ca9c389dd7eb06561ecff54e1fdf3546864d5cd5421d01f6632d88a",
+              "measured.log": "7d4b3f5b4c000ea045f6fcace960de45c9e4726ee480f24bb34a18aa6dd7de71",
+              "metrics.after.prom": "1bdf54b2089c1b05bb0378b32d704d3498fdaa99111a8b33943b27fda04b9798",
+              "metrics.before.prom": "9440003571b535a84dc4079d1be4483cbbb07043b47b91ee5fef71120d2c620c",
+              "metrics.jsonl": "7db1d8d594fa83a567c889ee5ddb12390808bf8537d3db92237ed2419cb2c0b5",
+              "rates.json": "06f76da99409df8d2bef3baaa1218419c7f5ed273ab022a865dfffdc92c809a2",
+              "server.log": "7b8b5eaccd077e095b929cdde0939c55441d2aed11b033bb196c7ac12f701d04"
+            },
+            "repeat": 1,
+            "row": "rows/p3/25f05c0fce016a7655c46eb3416dc58e68b3a226cfbd18f254d0b8b31bdf7461/chat-c8-r1.json",
+            "ttft_sample_count": 520
+          }
+        ],
+        "L4": [
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/5c0de33e1e0dbadcd44cacd4bd8afe9b7c040cf3da039da565537197979c942a/chat-c8-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/5c0de33e1e0dbadcd44cacd4bd8afe9b7c040cf3da039da565537197979c942a/raw/chat-c8-r0-20261105T021154Z-b7cfb3d4532c46419bc0c0d5bc4deaf6",
+            "raw_sha256": {
+              "configuration.json": "dd1ecb05190ef2288c7b13d9294dad6814c035d5a5e112828265fc392df9edc7",
+              "discard.guidellm.json": "e53d201e58758703dcf766669fee61461d12c048698b796ce7959669b00bae4d",
+              "discard.log": "c6d7a3b3d6379590012bcb6691fe0e18f4fa4282a45f49d2a7ac4ea0b9eb9032",
+              "gpu.jsonl": "18f581ca194997ca5f3a43fbb413c57ebe7d232c7d4a7c798ba887a5e171439b",
+              "measured.guidellm.json": "1f45ead77c8729426da858f9808b9d2989746f39f32f4faa88a88b141d65cbbe",
+              "measured.log": "91eb9763022d8dbd1d265beaf59ff4ff683b5e7cf0b622bf6a6bbb163d2ea0f9",
+              "metrics.after.prom": "5c1f5b77bcd22195ef5ace12eaa4ffbeb88bdb39499cb172c539457405f5cc0d",
+              "metrics.before.prom": "0928efdf445317c3d226d5c5aa3decc33f08520878844dbd4d4968209184cb8a",
+              "metrics.jsonl": "d58f28b0cfc30d3abacc02968772d002110c9fde5d2e82c513b23e1f18d520de",
+              "server.log": "7a500ca62e4e3416b23e34762f2037242e336052a9144f50059e06c3e15e41df"
+            },
+            "repeat": 0,
+            "row": "rows/p1/5c0de33e1e0dbadcd44cacd4bd8afe9b7c040cf3da039da565537197979c942a/chat-c8-r0.json",
+            "ttft_sample_count": 324
+          },
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/78d506ebcf2732803a18732921f9b329939751663d3dfdd2797d14c3838fa38e/chat-c8-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/78d506ebcf2732803a18732921f9b329939751663d3dfdd2797d14c3838fa38e/raw/chat-c8-r1-20261105T021933Z-a75799d8c8d64bcc9a90aea381520ee3",
+            "raw_sha256": {
+              "configuration.json": "b12a840bd69bcb4d9c6de9ab84f84834c678a7f5d12a6182fa9da979a774884d",
+              "discard.guidellm.json": "d9b7248817e716c91e55b6e5cbc54dd489e62b9333f2581d4c15f03a641f1520",
+              "discard.log": "071a03eefbd91b54d44b687f2748e62c6ab1ad19936b755c7c0d5d643550cc7f",
+              "gpu.jsonl": "466cb62637c5fc6214907bfe0e8963d606dbf1ff549d6c9660f13e09158f966b",
+              "measured.guidellm.json": "e4780f1906d70cfc98d0aeafd17b3f055cc7c620f19b9a49c30f59faf278e5a5",
+              "measured.log": "f24bd8bdff910ceae834dc1dbe2b415a37051e6826133e482087915b6594b4a1",
+              "metrics.after.prom": "daa65a494481a3c57eeea7a3782123d26e285941fe96ead75ebee04c42887818",
+              "metrics.before.prom": "a91b941e2d16b06bcd9ce066c59b7905ea09c83218104ec5209182b781132b4e",
+              "metrics.jsonl": "60b55aebba7646edea60131941ecd3e3d571bddbf8a0691bdb9807e77a052290",
+              "server.log": "227e4f779884f5826db1569b0f2b34050725de796976be233e6b778b2b48afa5"
+            },
+            "repeat": 1,
+            "row": "rows/p1/78d506ebcf2732803a18732921f9b329939751663d3dfdd2797d14c3838fa38e/chat-c8-r1.json",
+            "ttft_sample_count": 324
+          }
+        ]
+      },
+      "workload": "chat"
+    },
+    {
+      "archive": "archives/bf16-chat-c8-300s.tar.gz",
+      "archive_bytes": 6377428,
+      "archive_sha256": "3c4585261c36a26fcf9110164b6c9bc427e6c35359b05ba97ce9626d8f9f423a",
+      "concurrency": 8,
+      "id": "bf16-chat-c8-300s",
+      "matched_configuration_hash": "95bff649e8a782e49ade9f9773532c52d0df0f7a2519177e957e162d370bade0",
+      "measured_seconds": 300,
+      "model_format": "bf16",
+      "plots": {
+        "A10": "plots/group-673cd369ba749ddc3758f4b087b98a8d319cae2f6944f7474d27a5ac615f2cec.png",
+        "L4": "plots/group-dbeb9ee716ca040a0acdc668ff4095bef9a7dfa485f7f733ed0952ec5f459ae2.png"
+      },
+      "recomputed": {
+        "A10": {
+          "estimated_dollars_per_million_output_tokens": 2.075691101111412,
+          "goodput_tokens_per_second": 189.77775632852052,
+          "worst_itl_p95_milliseconds": 41.44226055519253,
+          "worst_ttft_p95_seconds": 0.8944222927093506
+        },
+        "L4": {
+          "estimated_dollars_per_million_output_tokens": 2.7745295715059366,
+          "goodput_tokens_per_second": 111.70181899765593,
+          "worst_itl_p95_milliseconds": 70.40802357243557,
+          "worst_ttft_p95_seconds": 1.2655656337738037
+        }
+      },
+      "repeats": {
+        "A10": [
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/79962d1fbd380a54d89d4310116b9a3b3777118f6524a2cad42b4737afabfab6/chat-c8-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/79962d1fbd380a54d89d4310116b9a3b3777118f6524a2cad42b4737afabfab6/raw/chat-c8-r0-20261107T011356Z-9b4f5fd41d75484cbea5f76ca4f1ae7a",
+            "raw_sha256": {
+              "configuration.json": "abef17e11ccd6071fca1e13b4098c7bf8fb89f53c244a6aedaaf7de9647cc746",
+              "discard.guidellm.json": "86087bacb82f0dc22f501d7c87f2d51242e770eb3529fbff1899edf8889d5c27",
+              "discard.log": "a49569f5678215fc5d20944dbd99b9a9d5d92650ec37d8d3c285613f632d6790",
+              "gpu.jsonl": "64141f396047b826666dae5d45c5d8cf10f9c557ae779c02fad7d449f7998620",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "4e0ca1ba3000ff8a513f212329b814a775460228ac3ace1c01767710b0549587",
+              "measured.log": "1a08e432c3422d37e01d9fbe740395a19dcb33e8d2a62796636b9f274362ef94",
+              "metrics.after.prom": "4c986ebda9353c3ea1f4db60d98f64fded222b380a15a9224be2f0c52155ed51",
+              "metrics.before.prom": "7f931f795d7dd6202a12ba8987319dd4ae0e857846ae0efa099d0ebc892e64bb",
+              "metrics.jsonl": "c9bd76234095d2f13c7644b2415eb1f6bd04fa814282c7094f0a006aed06d1ef",
+              "rates.json": "ef6fe741da163bb4fbbee6a1e9053a6e2f65e317082ee019b2674e4e9e439183",
+              "server.log": "831e2549a83e494363fffc47c259d3d1403f2ba7f970963ca10dc9cc7bee97a6"
+            },
+            "repeat": 0,
+            "row": "rows/p3/79962d1fbd380a54d89d4310116b9a3b3777118f6524a2cad42b4737afabfab6/chat-c8-r0.json",
+            "ttft_sample_count": 224
+          },
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/54f3ab3128922126ad68b3ad618355539c12496b0d2366a5479e3007327f75b9/chat-c8-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/54f3ab3128922126ad68b3ad618355539c12496b0d2366a5479e3007327f75b9/raw/chat-c8-r1-20261107T012206Z-efce60b36e2c4ffc88efb0d54d7826dd",
+            "raw_sha256": {
+              "configuration.json": "222b6c238e2817af784917e2f542b90c77c1c053c0cd92d70ed49b04fc60902b",
+              "discard.guidellm.json": "ea5ab54435b7b2fa67b023ca5e2f23cad5947c5ba671b232122ae67c54303767",
+              "discard.log": "38c1e539eb8aa36336ffc256876d774c900f224af981afcd21db5b2fa70b7423",
+              "gpu.jsonl": "66d619b3375ef53659784d74c2e90f635648558d53dbd330b1ff9b8e0cfff4d5",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "49331e4fd0925db240a7c11818ec392b03e0a24e5b37cd8d4bf66f0d68526374",
+              "measured.log": "d50281d651fb1bcb697883d6289d3d98adbec4755347ee823a6aea54b997f91a",
+              "metrics.after.prom": "68a0351020d340495e251c82c090851aeb9a7a05c3115cdc25ba84c9dc1c7f9f",
+              "metrics.before.prom": "ea51a7cdd72252deaf80cb3248d8e902f10d692a0a91f78a9252018fba75ead7",
+              "metrics.jsonl": "3ef1f4180cf27e07415a61667d2dbc9d11153041fc0fd47f6bfc7d0df2996952",
+              "rates.json": "ef6fe741da163bb4fbbee6a1e9053a6e2f65e317082ee019b2674e4e9e439183",
+              "server.log": "efbdf021b0d0969261440aba0b99ab5cbbf9d25e8239a4949e48fcef8a0bfbc8"
+            },
+            "repeat": 1,
+            "row": "rows/p3/54f3ab3128922126ad68b3ad618355539c12496b0d2366a5479e3007327f75b9/chat-c8-r1.json",
+            "ttft_sample_count": 224
+          }
+        ],
+        "L4": [
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/e546e6210d5fd4d564ad65339f0e409c5b2b621ba066d085231bcb01a5e56bfb/chat-c8-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/e546e6210d5fd4d564ad65339f0e409c5b2b621ba066d085231bcb01a5e56bfb/raw/chat-c8-r0-20261105T014053Z-2cb1cdc2167940a5850f93e980c3d98f",
+            "raw_sha256": {
+              "configuration.json": "edcd04133f2a971aa53cd40801f47d8cd5b2eb0d82e33d48ff70d2576a29d8e5",
+              "discard.guidellm.json": "493d514388209122c73d264a17f0434b6ced463c62a8334d3932fefd6342a436",
+              "discard.log": "7f049bb3a1288e04a422b033158e32256ea5256462eea23a489e655ff50340e0",
+              "gpu.jsonl": "94b9d272a66edae550716f1ee6e462a4911edae4d75f3840bd1bded2cd327a30",
+              "measured.guidellm.json": "8f4967adf462a0bbb55494dd3a7c19719951d019aea2a9277b4f32ae6cf64fb2",
+              "measured.log": "f5e566c604e1f4d5899064d2fc4970b262bd8d62268e160e076239df5402bcfe",
+              "metrics.after.prom": "385f0a67dafab1ed544d688a1e9882665a8f8fecd6d0a9088987c6f7452cbb15",
+              "metrics.before.prom": "fc3cb2f3888fd66812777649088ed1c50adbce76b4368f2a1c4524e08cf757cd",
+              "metrics.jsonl": "317e6dc6c45b4bfe0293cf6574d7306a265211ffc3709cb892ded7a3b97888b9",
+              "server.log": "11938a6d8f671df2b7faec1b8c3efc4292340dc842359c4ab1eea2f5fb8bcbe9"
+            },
+            "repeat": 0,
+            "row": "rows/p1/e546e6210d5fd4d564ad65339f0e409c5b2b621ba066d085231bcb01a5e56bfb/chat-c8-r0.json",
+            "ttft_sample_count": 136
+          },
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/93763cf18087c4633d356eecdf4c7de3d813ab6071a4aac9ac0c7a0e6ffcb3be/chat-c8-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/93763cf18087c4633d356eecdf4c7de3d813ab6071a4aac9ac0c7a0e6ffcb3be/raw/chat-c8-r1-20261105T015035Z-7c94d60f7b714f2586222c426fcf677a",
+            "raw_sha256": {
+              "configuration.json": "1f5a316653b41230c2366f4575d646c226ad4383ad54f6d8b14a908df950b03b",
+              "discard.guidellm.json": "ea16a8ba1f8fe223b72ddf584fc7ae9197ff15507a3ee7ba762f128f4843260a",
+              "discard.log": "8912106c74c5d07dab03b767413b856b3ca0884ad930a5e9d651a6e6eb95ad3a",
+              "gpu.jsonl": "55a101c5f3631012345c924c0e7859e413ce4277f7e7531e13dccf443517d1a3",
+              "measured.guidellm.json": "d35c1a5d574f4fa0466c599c406e36f47eaccd8d858257d287c0a221dfdcfe65",
+              "measured.log": "bba3e6112764a0d2c0394f9874dce5e564b9929031efa7d703b00f7cd8e42063",
+              "metrics.after.prom": "1c97078cda7c7f4d18a7b188511c3e6c269be24f90aba98bd40bab3ca8b396c5",
+              "metrics.before.prom": "9eec4becc39d45369bb22a53e5ee4992c30096d37b3dbaa03323e001e240183f",
+              "metrics.jsonl": "a62403d9d36565fa64e9ffc3447f5a19a26cf25435563cfe261bcc66ac5277f6",
+              "server.log": "6b03469a64cc9e2489768393c7e2a724f3fc05e8566e1e4138ab63506fd29007"
+            },
+            "repeat": 1,
+            "row": "rows/p1/93763cf18087c4633d356eecdf4c7de3d813ab6071a4aac9ac0c7a0e6ffcb3be/chat-c8-r1.json",
+            "ttft_sample_count": 136
+          }
+        ]
+      },
+      "workload": "chat"
+    },
+    {
+      "archive": "archives/bf16-rag-c2-1200s.tar.gz",
+      "archive_bytes": 23188080,
+      "archive_sha256": "4b4bdd5534c59089b2044c263ff39fc085f5b881d5feb6f0a0e5ac34d4b3ddcf",
+      "concurrency": 2,
+      "id": "bf16-rag-c2-1200s",
+      "matched_configuration_hash": "bb2172e41de888ef26b2855607a4accf18234e84d978d97eb8ab889d1bc68f55",
+      "measured_seconds": 1200,
+      "model_format": "bf16",
+      "plots": {
+        "A10": "plots/group-a1a07ee236263325fa53bc7043d17378e75d38ad20451573677f0159211a9ffe.png",
+        "L4": "plots/group-17f9885fce13ae2bb1e7a11dc25afdfaaaf47cd3ba9ec9c8c1d1f03b25ef6a94.png"
+      },
+      "recomputed": {
+        "A10": {
+          "estimated_dollars_per_million_output_tokens": 9.037221370214711,
+          "goodput_tokens_per_second": 43.588619096827664,
+          "worst_itl_p95_milliseconds": 41.80251054428331,
+          "worst_ttft_p95_seconds": 1.5670068264007568
+        },
+        "L4": {
+          "estimated_dollars_per_million_output_tokens": 11.709116783381086,
+          "goodput_tokens_per_second": 26.46826449283295,
+          "worst_itl_p95_milliseconds": 69.32352895113691,
+          "worst_ttft_p95_seconds": 1.864854097366333
+        }
+      },
+      "repeats": {
+        "A10": [
+          {
+            "actual_gpu_name": "NVIDIA A10G",
+            "archive_member": "p3/b3faec7b75e3143dc2d7df4aa9135e6a40c275eb0f8d18376c230771794b0b23/rag-c2-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/b3faec7b75e3143dc2d7df4aa9135e6a40c275eb0f8d18376c230771794b0b23/raw/rag-c2-r0-20261107T032713Z-820da2215a534d888fa9d219b9071eba",
+            "raw_sha256": {
+              "configuration.json": "d3e00e61c46f0f6aa60e423c613f6f16507f8cbf7076702b21eb205d9f9750a6",
+              "discard.guidellm.json": "cef82c5bc1d3de9e194e3bc6be9562014a83adfe5563755e1d3f2fc04cd18679",
+              "discard.log": "3e230ca42c2651d2457fb7c52e874a2068fa448efe6fb86319a72f23b0cca7ae",
+              "gpu.jsonl": "135460da9351671d1db3eb7325be2a368acbdc53d103acc8a7a7f1c36a38c101",
+              "hardware.json": "cb78b13cf28d63890d9071852ffb37c054a5e1ed18b11be8f5cdea415b67f5fb",
+              "measured.guidellm.json": "131a779b91ca46faadc77136a3d3e64724fdabbbcb0f0c0ee0e26eca5759b3f3",
+              "measured.log": "4a68bca31a26e4291a7e6d473c4951d737c2c05cb09f55b4b5fc95df0c6c59c0",
+              "metrics.after.prom": "8451c018537ca40e22f7d7ffc1b5fd28b122657aefb6801d3923d908d4e37138",
+              "metrics.before.prom": "257f4e66ad9aef3affda9370b72a62fa54740265f93306cf31992fb37ab456ba",
+              "metrics.jsonl": "711c189429cb439d631626c75b92960d42cfd8c67eba0dd0fcd5a676cf4a4935",
+              "rates.json": "49db168459e715069020be37783b2b9dfb6589a17aa41c314badb7ca3c9fe75e",
+              "server.log": "1a9c5493aaaa5d41d52fd3ac65cf34d0b6480844c3b4bd8b0bff77d687c933b9"
+            },
+            "repeat": 0,
+            "row": "rows/p3/b3faec7b75e3143dc2d7df4aa9135e6a40c275eb0f8d18376c230771794b0b23/rag-c2-r0.json",
+            "ttft_sample_count": 262
+          },
+          {
+            "actual_gpu_name": "NVIDIA A10G",
+            "archive_member": "p3/670b34551148775e7887f7966ff5c72433f7bae813ec6747c1de015febc5eb44/rag-c2-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/670b34551148775e7887f7966ff5c72433f7bae813ec6747c1de015febc5eb44/raw/rag-c2-r1-20261107T035114Z-6712426e0a49474f9dbdb54a9cfd3884",
+            "raw_sha256": {
+              "configuration.json": "c74e6ad78d2180749cb20e7c167fe4b74e4da2f840f232c15ebd644beeb95731",
+              "discard.guidellm.json": "49eb5f59fa54466cd2a2534fc0b3c5886411e9d1fdcf3a8890d0a0a1e4ff1540",
+              "discard.log": "896f55319984b1409f1d47d54495546db395db41a112a7b10fab33d2b1785341",
+              "gpu.jsonl": "b4e8503f3a2aa99820c53da613dddddbc83114a2e43be735d0be3ddb156aa5d4",
+              "hardware.json": "cb78b13cf28d63890d9071852ffb37c054a5e1ed18b11be8f5cdea415b67f5fb",
+              "measured.guidellm.json": "73a9857f4948da8d1141ef534c320aec5a28a0c95a2519be1badb0015c771b39",
+              "measured.log": "ca0791aa44d1ce0a4381c8e63318ea9facadffa0c2df97e15777004361130cef",
+              "metrics.after.prom": "b9bd283ef24aa0ca7a3f037f8c6783843d5f91c190e95057ee4c85cf5af91bf1",
+              "metrics.before.prom": "364274cd49152c0ec92124c434490a291f19b358bd10bfd268e48a30d5099b4d",
+              "metrics.jsonl": "d74e4a21d3bce941e85f32348011ba0ae7451a187437a948c3c2513511108f15",
+              "rates.json": "49db168459e715069020be37783b2b9dfb6589a17aa41c314badb7ca3c9fe75e",
+              "server.log": "6ab011786e71e1fdd4f071587544bc22ddaf16bfdc7c5d31d020fb5328d58a8c"
+            },
+            "repeat": 1,
+            "row": "rows/p3/670b34551148775e7887f7966ff5c72433f7bae813ec6747c1de015febc5eb44/rag-c2-r1.json",
+            "ttft_sample_count": 264
+          }
+        ],
+        "L4": [
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/d8d10ea9871329c4b8d2ffdd3802b847de42b1ec8d54a6339848e082c62b45f1/rag-c2-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/d8d10ea9871329c4b8d2ffdd3802b847de42b1ec8d54a6339848e082c62b45f1/raw/rag-c2-r0-20261105T051700Z-cb9b5aad3c8241059f077c1482ef8262",
+            "raw_sha256": {
+              "configuration.json": "346f48deabd91dc33c682cba69253350419f228bd85b1289abbbc514778fedcb",
+              "discard.guidellm.json": "24377f53f77af384b70263b9324b66de0f1253e0f727d654c7dfc15e56ee402b",
+              "discard.log": "48563197f7213610d35c2f4ca31054471ffb63084f63fc8761a9f39fb3c1b310",
+              "gpu.jsonl": "a4b76ebef5f991a2717d9151e6f5940c5745d3fe3e84e3080f74d2ece7ae8f0c",
+              "measured.guidellm.json": "b8cac23a13dfb0cf84c9140b1eab5152a07a6b6dfce9a251b2d4246ecbd20893",
+              "measured.log": "75d3e0c38051ca718602837c91c2d45311f88e8f442c08a022da20dd078bd6f9",
+              "metrics.after.prom": "fd36c1dc0ee5a1d8dbd450da948afbd61ba7feacb7a4b4c85813c85cc2d5dc4a",
+              "metrics.before.prom": "f2828b9b73c775a789d0ae4bfd0cc6880da5a9e26c0bb138a04d097063f6dfa0",
+              "metrics.jsonl": "c073f0026b6818f5051f84615c291dad42775aa9aba77da9d98287979dc39feb",
+              "server.log": "99d8c878ef75ec8473fc0fe385c824afbd7cddc3e2da9ad612c561d8f392c543"
+            },
+            "repeat": 0,
+            "row": "rows/p1/d8d10ea9871329c4b8d2ffdd3802b847de42b1ec8d54a6339848e082c62b45f1/rag-c2-r0.json",
+            "ttft_sample_count": 160
+          },
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/a7d23149a2decef2e57ba51b5e9f858a4a9af8674764d5b52c0ece01532550f7/rag-c2-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/a7d23149a2decef2e57ba51b5e9f858a4a9af8674764d5b52c0ece01532550f7/raw/rag-c2-r1-20261105T054140Z-3bd647d3b3f241c6af95b2af93d55eba",
+            "raw_sha256": {
+              "configuration.json": "909ddaf28257354169edae617206db621845c7492c61b5025aaf2cedab3c8412",
+              "discard.guidellm.json": "024f4c669365f00979a1ffa082a5bdb59d2b08b33c3b10f87b3ee7d1977bd487",
+              "discard.log": "5dd7769d20132f1f2ddcc7c4bd33bd7c9d61d98f6f59bbe63ae125c9ae139616",
+              "gpu.jsonl": "844bf0b9faa315bd8ec03faf37f7aee6d7334802b58cc518bab35309ada211a1",
+              "measured.guidellm.json": "63a55955d65be974fb8e56f81775dbac22b0c33df33f0c79946de03bb3be5364",
+              "measured.log": "357ea880e4efe5f526a099b95371ccc823c41203636f0003a41862d6f9199233",
+              "metrics.after.prom": "941a0a0297b015063091ce0f4a448ac6b272860165e921f7fc24bc6e4bcb2315",
+              "metrics.before.prom": "7f7204e9dde7f415fdc165669df54f2f3f66185d9c50a9e842a8b12afedbcb4d",
+              "metrics.jsonl": "503f157739f6c587b1e59dc3618467a33d903d6509c8ab0793615948b79a5ac0",
+              "server.log": "8bc49f7214dfe01e777fb2534234c15b9a550fd35978ab58e36a9ed004eb749b"
+            },
+            "repeat": 1,
+            "row": "rows/p1/a7d23149a2decef2e57ba51b5e9f858a4a9af8674764d5b52c0ece01532550f7/rag-c2-r1.json",
+            "ttft_sample_count": 160
+          }
+        ]
+      },
+      "workload": "rag"
+    },
+    {
+      "archive": "archives/awq-rag-c4-300s.tar.gz",
+      "archive_bytes": 6378960,
+      "archive_sha256": "7a0a926cf424a0c81e2701f67f5c738cb062596a481e3b0419a0a11989fadbf9",
+      "concurrency": 4,
+      "id": "awq-rag-c4-300s",
+      "matched_configuration_hash": "e8e7175af27f6d14a871b2de57914730e6ce3630d0be899c00573f3fc32f89e8",
+      "measured_seconds": 300,
+      "model_format": "awq",
+      "plots": {
+        "A10": "plots/group-1e5c83f34b0369cc818c812f8a748fb8c2c076d014623e780e0f2f3805cd1755.png",
+        "L4": "plots/group-4a3f8960f48298685a1844bf4117c0a9c8c4201f44709367a7d2661b00a08e60.png"
+      },
+      "recomputed": {
+        "A10": {
+          "estimated_dollars_per_million_output_tokens": 3.0777967926243943,
+          "goodput_tokens_per_second": 127.98765693173328,
+          "worst_itl_p95_milliseconds": 26.155363974259725,
+          "worst_ttft_p95_seconds": 2.555720329284668
+        },
+        "L4": {
+          "estimated_dollars_per_million_output_tokens": 3.6563897819157036,
+          "goodput_tokens_per_second": 84.76120394298408,
+          "worst_itl_p95_milliseconds": 42.22036845719994,
+          "worst_ttft_p95_seconds": 2.855553388595581
+        }
+      },
+      "repeats": {
+        "A10": [
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/47167bc3812b195bbaa3e9e48df0916ef864f138d3bd050b2d8026b6c4e282fc/rag-c4-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/47167bc3812b195bbaa3e9e48df0916ef864f138d3bd050b2d8026b6c4e282fc/raw/rag-c4-r0-20261107T030627Z-ebba027f968246d0a58decd9f2c8ff62",
+            "raw_sha256": {
+              "configuration.json": "85e3d4505eee2529588fc127c1054d2cccee8d914b1722390d80e40f66bcbf10",
+              "discard.guidellm.json": "fac97339fc32577087701852dd4c46e44615e8bbe8d9010336fbc0d99d5334d6",
+              "discard.log": "4bb8609dbd0286f4b1773ce3fbbdf948dc854ac54c49f6b230fec64b48bebb01",
+              "gpu.jsonl": "a0c26badc3ec0ca0028575a554563d9a28c3934828a7d575b27360b126e8bff9",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "ab6b769f37d4baa7b10f504fe453a726bf8b52ffe9df8f9c24b6725c977bc609",
+              "measured.log": "81f3d093036fb7a55a707614b915d0d00728ba884dd3405abb8ca7c419980959",
+              "metrics.after.prom": "c32425de11d672d5b45c1c771c5c9183ea9959103b7cb1ec830fd711130227b8",
+              "metrics.before.prom": "32a8954359d147e61c359f9932d1e418f460e94420830cd26d3926e0234bcb3d",
+              "metrics.jsonl": "809632ac5659aa810e243b3a894724818e8f888217e69e4f9cdb2cf527d41823",
+              "rates.json": "06f76da99409df8d2bef3baaa1218419c7f5ed273ab022a865dfffdc92c809a2",
+              "server.log": "2f5c988dab0be0b9ce9ad52d147065afac0f48f4dc29a14087fde2ef31cce5f8"
+            },
+            "repeat": 0,
+            "row": "rows/p3/47167bc3812b195bbaa3e9e48df0916ef864f138d3bd050b2d8026b6c4e282fc/rag-c4-r0.json",
+            "ttft_sample_count": 192
+          },
+          {
+            "actual_gpu_name": "NVIDIA A10",
+            "archive_member": "p3/8925247dc9c5af9d32a07cbe965ed1cef091a674ce197d4793a7be5981ab7467/rag-c4-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p3/8925247dc9c5af9d32a07cbe965ed1cef091a674ce197d4793a7be5981ab7467/raw/rag-c4-r1-20261107T031615Z-5a076b5a29154da1a978ddf3c69c5402",
+            "raw_sha256": {
+              "configuration.json": "92c72af9d4240907b3e6836fd688a1f3e3a00d799dc878fd699ff7d0bf023fdd",
+              "discard.guidellm.json": "69602817b5bb19ecac0277654f43f91b552f8efc14d7a8c993f1259c1072fac0",
+              "discard.log": "76b86c9c88fc89d5863afd663175042d65ed2adc61d585fafb11a7f4b50870a3",
+              "gpu.jsonl": "d44f715ba2fa582fddc7cd785429baeecd8b90ba32895ed28d32dac4b0c122d8",
+              "hardware.json": "b21689c46c46f80b70f864287e548fdda9081923da26efd08bb0f7a4605e0de8",
+              "measured.guidellm.json": "3d337336a2f3a731b4af20c11b686e9e18cd5da56ed751b1c0fb226d3df71e6e",
+              "measured.log": "e53ac484366f5a75f46464ae4519f7aaac73133a51f0fc3e5c99fd6e85f750a5",
+              "metrics.after.prom": "fb52341b018ba76c8db9a368d44a17eadf3db8762ef44f51d874b550a48eed58",
+              "metrics.before.prom": "a60ad60c9d4301509ae92f68f6b02467226ef9718442e39d0469c8098762a334",
+              "metrics.jsonl": "6a12f11039d415668a90b7d36fffbab15f2073a85f03556b1600cc0c5cb369bf",
+              "rates.json": "06f76da99409df8d2bef3baaa1218419c7f5ed273ab022a865dfffdc92c809a2",
+              "server.log": "c683ebabd9db38f85d686a9b1244e497d8eca2155332d30f76b974d2aecc2f85"
+            },
+            "repeat": 1,
+            "row": "rows/p3/8925247dc9c5af9d32a07cbe965ed1cef091a674ce197d4793a7be5981ab7467/rag-c4-r1.json",
+            "ttft_sample_count": 196
+          }
+        ],
+        "L4": [
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/cc5e4b136713fa5298524dacaa481ba58cf64aaf4ca03b3f52a1b8a9e0ad1101/rag-c4-r0.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/cc5e4b136713fa5298524dacaa481ba58cf64aaf4ca03b3f52a1b8a9e0ad1101/raw/rag-c4-r0-20261105T022616Z-d22d0136332d4d0ca9e969548b3b7eba",
+            "raw_sha256": {
+              "configuration.json": "0b558cc3f79c133388b2c3de3434b2df73b1c065f95a1f06e012c02f73225dc7",
+              "discard.guidellm.json": "652b3581c685c81903664da523d700cf96a3abe3da1adb7fb7277768460ac32e",
+              "discard.log": "7ae5b304f46dbcbfce6e02ea6a01098679a473f48f28d3ed0b13a0dd322ef242",
+              "gpu.jsonl": "f1e722ab490a6646b49c11189d68b26a2111eded524ceb8de538dd3b4ae28b53",
+              "measured.guidellm.json": "be1f1150ff51ba250c16abda5c29e8185a1151bd685ff02d8cea3b9768d075df",
+              "measured.log": "64d8f60bb17c2f722c98d29cd1ebb6aa9b25cea548ee0cb03178e074c976673f",
+              "metrics.after.prom": "060e7173cadc893486c8ad6043ee237090b026013483d355d73a5b26f034c3c6",
+              "metrics.before.prom": "472fe5466edc482929bd68abcc1db4b9a7b07ecd3ad094aed92748421a3f85a3",
+              "metrics.jsonl": "8cb1e2ba3bf51c1bd53ea8b8ab979584a385039f1efdd49ce38c1d885cd06fdf",
+              "server.log": "81be6c440777dbeb19efb5ea2a37d7a28bf6c7886374e5b143b88948871045fd"
+            },
+            "repeat": 0,
+            "row": "rows/p1/cc5e4b136713fa5298524dacaa481ba58cf64aaf4ca03b3f52a1b8a9e0ad1101/rag-c4-r0.json",
+            "ttft_sample_count": 128
+          },
+          {
+            "actual_gpu_name": null,
+            "archive_member": "p1/44f01e30f87b413a7ae4cb8d63d4e2dc99d41e808898bb0af4b5356c9492bd05/rag-c4-r1.json",
+            "errored_requests": 0,
+            "raw_directory": "p1/44f01e30f87b413a7ae4cb8d63d4e2dc99d41e808898bb0af4b5356c9492bd05/raw/rag-c4-r1-20261105T023249Z-37a1bcee707e4a3c917c0cdc34e952c6",
+            "raw_sha256": {
+              "configuration.json": "92cda324a9670594ac2b47713112af2e29bf141a18c9d9bae253a38ea57d8b7d",
+              "discard.guidellm.json": "707617afe8a6588667763a729cd7e66efdea9e95e58f1035b6803b8fc43659b5",
+              "discard.log": "b5037aa9f142653464b3198401bc2a28f63644fa7fa39273fe0177f6a9568059",
+              "gpu.jsonl": "2bd120601b03df221628efedda37abc717ae655973095592dff70fc7bcf7d2aa",
+              "measured.guidellm.json": "5eedf441f889b2ff5a1d4ad4071bffc4099146502eb83c41de2884e855d709b9",
+              "measured.log": "54fba550538cf3b60b3cf7db406f6a1f16fd43e4d76b0ed308d6499903bfc7af",
+              "metrics.after.prom": "33dae9880d1b01914e1835f0d383d225dd1184c4effcf78fabdb63e896023e1b",
+              "metrics.before.prom": "2707d4a97e324481c507252dbec291d4377dd6ea12c829653bb21938e60a5a03",
+              "metrics.jsonl": "3c3153797b8c997b8ccdeb5e4c7db2beb9a00bdcb68310f81cfa06d2fc471f4f",
+              "server.log": "83bb688f21047e06976e3fcce4b610e9b34a5606dffd1701574b2f1f01e7a41c"
+            },
+            "repeat": 1,
+            "row": "rows/p1/44f01e30f87b413a7ae4cb8d63d4e2dc99d41e808898bb0af4b5356c9492bd05/rag-c4-r1.json",
+            "ttft_sample_count": 128
+          }
+        ]
+      },
+      "workload": "rag"
+    }
+  ],
+  "rate_snapshot": {
+    "a10_gpu_dollars_per_second": 0.000306,
+    "cpu_dollars_per_core_second": 1.31e-05,
+    "l4_gpu_dollars_per_second": 0.000222,
+    "memory_dollars_per_gib_second": 2.22e-06,
+    "observed_utc": "2026-11-07T05:23:08Z",
+    "source": "https://modal.com/pricing"
+  },
+  "rate_source": "https://modal.com/pricing",
+  "schema_version": 1,
+  "selection": "Five matched, two-repeat P3 points with sufficient p95 samples under the fixed SLO",
+  "source_volume": "llm-serving-p1-results-v2"
+}
