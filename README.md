@@ -1,8 +1,23 @@
 # LLM serving
 
-A reproducible study of vLLM serving goodput, latency, and cost on Modal GPUs. The work starts with a local simulator harness, then measures Qwen3-8B on L4 and A10 and compares prefix-aware routing policies.
+A study of vLLM serving throughput, latency, and cost. It uses a local simulator to check the measurement harness, then benchmarks Qwen3-8B on Modal's L4 and A10 allocations and tests a prefix-aware router.
 
-Status: P0–P3 have measured results with the limits in [STATE.md](STATE.md). The P4 evidence audit and reproduction package are published here; P5 remains planned. See [docs/project.md](docs/project.md) for the project PRD, architecture diagram, and measurement rules.
+## Results
+
+Across five selected, longer-running comparisons that met the fixed latency targets, the A10 allocation delivered **1.51–1.70× the L4 goodput** and **15.8–25.2% lower estimated steady-state cost per output token**. Each point had two repeats per allocation and no request errors. Goodput is the lower output rate of the two repeats.
+
+| Example | A10 allocation | L4 allocation |
+| --- | ---: | ---: |
+| AWQ chat, concurrency 8 | 438.5 tokens/s | 273.0 tokens/s |
+| BF16 RAG, concurrency 4 | 73.3 tokens/s | 45.4 tokens/s |
+
+These are selected operating points, not a full-grid hardware winner. Two BF16 RAG pairs received A10G hardware, and the L4 runs lack separate physical GPU attestation. The shorter full-grid curves had too few samples for reliable p95 comparisons. Cost figures are estimates, not actual bills. The bounded live router comparison showed no cache-hit advantage and missed its proxy-overhead target. See the [complete result table, plots, and limitations](docs/p4.md#bounded-result).
+
+## Explore and reproduce
+
+- [Offline evidence reproduction](#p4-full-evidence-and-offline-reproduction) regenerates the comparisons and plots from archived results without a GPU or Modal access. It requires Python 3.12+, `uv`, and approximately 700 MiB of scratch space for the selected-pair run.
+- [Architecture and measurement rules](docs/project.md) describe the harness, workloads, and latency targets. [Project state](STATE.md) records completed work and verification.
+- The simulator checks the measurement path; its performance is not a prediction of GPU performance. A targeted optimization phase remains planned.
 
 ## Local setup and smoke run
 
